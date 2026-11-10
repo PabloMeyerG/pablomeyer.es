@@ -113,7 +113,7 @@
       raf = quieto ? 0 : requestAnimationFrame(loop);
     };
     const kick = () => { if (!raf) raf = requestAnimationFrame(loop); };
-    row.addEventListener('pointerenter', () => { s.z[0] = 1.04; kick(); if (name) scramble(name); });
+    row.addEventListener('pointerenter', () => { s.z[0] = 1.04; kick(); });
     row.addEventListener('pointermove', e => {
       const r = row.getBoundingClientRect();
       s.x[0] = ((e.clientX - r.left) / r.width - 0.5) * -3;

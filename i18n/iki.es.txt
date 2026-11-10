@@ -189,7 +189,7 @@ alt="Phone on a white plinth showing the IKI Instagram profile grid" ||| alt="M�
 # --- Cierre y siguiente proyecto ---
 aria-label="Closing" ||| aria-label="Cierre"
 <span>Brand Identity / Art Direction / Digital</span> ||| <span>Identidad de marca / Dirección de arte / Digital</span>
->Next project · 02< ||| >Siguiente proyecto · 02<
+>Next project · 03< ||| >Siguiente proyecto · 03<
 alt="Preview of the Coach App case" ||| alt="Vista previa del proyecto Coach App"
 <span>UX/UI · Product · 2025</span> ||| <span>UX/UI · Producto · 2025</span>
 <span>View case →</span> ||| <span>Ver proyecto →</span>

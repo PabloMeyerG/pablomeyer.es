@@ -16,7 +16,7 @@ href="#experience">Experience</a> ||| href="#experience">Experiencia</a>
 href="#contact">Contact</a> ||| href="#contact">Contacto</a>
 # --- Hero ---
 <span>Pablo</span> <span class="outline">Meyer</span> ||| <span>Pablo</span> <span class="outline">Meyer</span>
-<strong>Graphic and UX/UI designer.</strong> I design brands, packaging, campaigns and apps, most of it in-house for companies like Porcelanosa Grupo. ||| <strong>Diseñador gráfico y UX/UI.</strong> Diseño marcas, packaging, campañas y apps, casi siempre en plantilla, para empresas como Porcelanosa Grupo.
+<strong>Hi, I'm Pablo, a graphic and UX/UI designer.</strong> Packaging, campaigns, identities and app screens, most of it made in-house for companies like Porcelanosa Grupo. ||| <strong>Hola, soy Pablo, diseñador gráfico y UX/UI.</strong> Packaging, campañas, identidades y pantallas de app, casi todo hecho en plantilla para empresas como Porcelanosa Grupo.
 >View projects →< ||| >Ver proyectos →<
 # CV en castellano
 href="../assets/downloads/CV-PabloMeyer.pdf" download="CV-PabloMeyer.pdf" ||| href="../assets/downloads/CV-PabloMeyer-ES.pdf" download="CV-PabloMeyer-ES.pdf"
@@ -28,8 +28,15 @@ aria-label="Availability, location, languages and disciplines" ||| aria-label="D
 <li class="fact">Brand Identity · Digital · UX/UI</li> ||| <li class="fact">Identidad de marca · Digital · UX/UI</li>
 # --- Proyectos ---
 >Work.</h2> ||| >Proyectos.</h2>
->2 case studies · Playground< ||| >2 casos de estudio · Playground<
-IKI is a conceptual fashion identity exploring understated elegance through branding, packaging, art direction and digital design. ||| IKI es una identidad de moda conceptual que explora la elegancia discreta a través del branding, el packaging, la dirección de arte y el diseño digital.
+>3 case studies · Playground< ||| >3 casos de estudio · Playground<
+A year as the in-house designer of a vocational training school: the brand rollout, Meta Ads creatives and printed course dossiers. ||| Un año como diseñador in-house de un centro de formación profesional: el despliegue de la marca, creatividades para Meta Ads y dosieres de curso impresos.
+>In-house designer< ||| >Diseñador in-house<
+>In-house work< ||| >Trabajo in-house<
+>Brand Rollout< ||| >Despliegue de marca<
+>Campaigns< ||| >Campañas<
+>Print< ||| >Impresión<
+alt="Educa Projects — course dossier, a spread from it and an Instagram post" ||| alt="Educa Projects — dosier de curso, una de sus dobles páginas y un post de Instagram"
+A fashion brand made up from scratch: logo, packaging, posters and web, all following the same rules. ||| Una marca de moda inventada desde cero: logo, packaging, cartelería y web, todo con las mismas reglas.
 A redesign of Coach, an adaptive fitness app focused on training, nutrition and progress. ||| Rediseño de Coach, una app de fitness adaptativa centrada en entrenamiento, nutrición y progreso.
 <dt>Role</dt> ||| <dt>Rol</dt>
 <dt>Year</dt> ||| <dt>Año</dt>
@@ -50,12 +57,9 @@ alt="Coach — Today, active workout and rest screens" ||| alt="Coach — pantal
 One-off pieces, experiments and personal work, 2023&nbsp;—&nbsp;2025. ||| Piezas sueltas, experimentos y trabajo personal, 2023&nbsp;—&nbsp;2025.
 >Explore playground <span ||| >Explorar Playground <span
 aria-label="Playground preview" ||| aria-label="Muestra de Playground"
-alt="Palo Market Fest poster: food trucks, vinyl records and bold white type on orange" ||| alt="Cartel de Palo Market Fest: food trucks, vinilos y tipografía blanca sobre naranja"
-alt="Editorial spread on Steve Jobs: a black page of body text beside a black-and-white portrait" ||| alt="Doble página editorial sobre Steve Jobs: una página negra de texto junto a un retrato en blanco y negro"
-alt="Utopick Caramel chocolate wrapper: paper-boat logo on a yellow and red pattern" ||| alt="Envoltorio de chocolate Utopick Caramel: el logo del barco de papel sobre un patrón amarillo y rojo"
-alt="Retro collage: Steve Jobs over an early Macintosh saying hello, on a neon grid" ||| alt="Collage retro: Steve Jobs sobre un Macintosh antiguo que dice «hello», en una cuadrícula de neón"
+alt="Palo Market Fest poster in a street billboard: food trucks, vinyl records and bold white type on orange" ||| alt="Cartel de Palo Market Fest en un mupi de calle: food trucks, vinilos y tipografía blanca sobre naranja"
+alt="Utopick Caramel chocolate bar, front, side and back with the nutrition label, between pieces of chocolate and caramel" ||| alt="Tableta de chocolate Utopick Caramel: frontal, lateral y trasera con la tabla nutricional, entre trozos de chocolate y caramelo"
 aria-hidden="true">Poster< ||| aria-hidden="true">Cartel<
-aria-hidden="true">Experiment< ||| aria-hidden="true">Experimento<
 # --- Sobre mí ---
 >About.</h2> ||| >Sobre mí.</h2>
 I work on both brand and product, from packaging and print files to user flows and screens in Figma. I like the projects where both have to fit together. ||| Trabajo tanto en marca como en producto: del packaging y los archivos de imprenta a los flujos de usuario y las pantallas en Figma. Me gustan los proyectos en los que las dos cosas tienen que encajar.
@@ -63,19 +67,24 @@ Most of my work so far has been in-house: packaging, sales presentations, Meta A
 <h3>Education</h3> ||| <h3>Formación</h3>
 <strong>Master's in Digital Marketing</strong> ||| <strong>Máster en Marketing Digital</strong>
 <strong>Higher Diploma in Digital Design</strong> ||| <strong>Título Superior en Diseño Digital</strong>
+<strong>Professional Master's in Graphic Design</strong> ||| <strong>Máster Profesional de Diseño Gráfico</strong>
+<span>UDIMA and CEI · 2024</span> ||| <span>UDIMA y CEI · 2024</span>
+alt="The printed Steve Jobs book held open at the Macintosh spread: “Think Different.” beside a retro collage" ||| alt="El libro de Steve Jobs impreso, abierto por la doble página del Macintosh: «Think Different.» junto a un collage retro"
 <strong>Higher Technician in 3D Animation, Games and Interactive Environments</strong> ||| <strong>Técnico Superior en Animaciones 3D, Juegos y Entornos Interactivos</strong>
 <h3>Tools</h3> ||| <h3>Herramientas</h3>
 <h3>Languages</h3> ||| <h3>Idiomas</h3>
+<h3>When I'm not designing</h3> ||| <h3>Cuando no estoy diseñando</h3>
+<li>Browsing Pinterest</li> ||| <li>Explorar Pinterest</li>
+<li>Building Lego and Gundam kits<span ||| <li>Montar Lego y maquetas Gundam<span
+<li>Watching Formula 1 on Sundays</li> ||| <li>Ver la Fórmula 1 los domingos</li>
+<li>Reading about watches I can't afford yet</li> ||| <li>Leer sobre relojes que todavía no me puedo permitir</li>
+<li>Running</li> ||| <li>Correr</li>
 <li>Spanish <span>· Native</span></li> ||| <li>Español <span>· Nativo</span></li>
 <li>English <span>· Professional</span></li> ||| <li>Inglés <span>· Profesional</span></li>
 <li>German <span>· Intermediate</span></li> ||| <li>Alemán <span>· Intermedio</span></li>
 # --- Experiencia ---
 >Experience.</h2> ||| >Experiencia.</h2>
->Aug 2025 — Nov 2025< ||| >Ago 2025 — Nov 2025<
->Aug 2024 — Aug 2025< ||| >Ago 2024 — Ago 2025<
->Feb 2022 — Apr 2022< ||| >Feb 2022 — Abr 2022<
 >Graphic &amp; digital designer< ||| >Diseñador gráfico y digital<
-Graphic material and creatives for social media and digital campaigns. ||| Material gráfico y creatividades para redes sociales y campañas digitales.
 Packaging and corporate merchandising pieces. ||| Packaging y piezas de merchandising corporativo.
 Ad campaign creatives with the marketing team and the agency. ||| Creatividades para campañas de ads con el equipo de marketing y la agencia.
 Visual consistency of the brand across every format and touchpoint. ||| Coherencia visual de la marca en todos los formatos y puntos de contacto.
@@ -88,12 +97,9 @@ Redesign and rollout of the brand's visual identity. ||| Rediseño e implantaci�
 Running and tracking Meta Ads campaigns. ||| Gestión y seguimiento de campañas de Meta Ads.
 Digital and editorial layout. ||| Diseño y maquetación de materiales digitales y editoriales.
 Coordination with an external agency and project follow-up. ||| Coordinación con agencia externa y seguimiento de proyectos.
->Graphic designer &amp; 3D artist · Internship< ||| >Diseñador gráfico y artista 3D · Prácticas<
-Visual content for video games and digital experiences. ||| Contenido visual para videojuegos y experiencias digitales.
-3D models and textures for interactive projects. ||| Modelos 3D y texturas para proyectos interactivos.
 # --- Contacto ---
 Let's <span class="hl">talk.</span> ||| <span class="hl">Hablemos.</span>
-Most of it is above. If you need references, my availability or more detail on a case, write to me. I answer myself, usually within a day. ||| Casi todo está aquí arriba. Si necesitas referencias, saber mi disponibilidad o más detalle de algún proyecto, escríbeme. Te contesto yo mismo, normalmente en menos de un día.
+Got a role, a project or a question about one of the cases? Write to me and I'll get back to you the same day. ||| ¿Tienes un puesto, un proyecto o una duda sobre algún caso? Escríbeme y te contesto en el día.
 >Direct contact< ||| >Contacto directo<
 aria-label="Pablo Meyer on LinkedIn" ||| aria-label="Pablo Meyer en LinkedIn"
 >Send me a message< ||| >Escríbeme<
@@ -102,19 +108,16 @@ placeholder="Your name" ||| placeholder="Tu nombre"
 placeholder="you@email.com" ||| placeholder="tu@email.com"
 >Tell me your name.< ||| >Dime tu nombre.<
 >Enter a valid email so I can reply.< ||| >Escribe un email válido para poder responderte.<
-for="f-subject">Subject< ||| for="f-subject">Asunto<
->Pick a topic…< ||| >Elige un tema…<
->Role or hiring process< ||| >Puesto o proceso de selección<
->Questions about a case< ||| >Preguntas sobre un proyecto<
->Freelance project< ||| >Proyecto freelance<
-value="Other">Other< ||| value="Other">Otro<
->Pick a topic.< ||| >Elige un tema.<
 for="f-message">Message< ||| for="f-message">Mensaje<
 placeholder="Tell me briefly what you have in mind…" ||| placeholder="Cuéntame brevemente qué tienes en mente…"
 >Write a short message.< ||| >Escribe un mensaje corto.<
->I reply within 24h< ||| >Respondo en menos de 24 h<
 >Send →< ||| >Enviar →<
 >Message sent. I'll get back to you soon.< ||| >Mensaje enviado. Te responderé lo antes posible.<
 alt="Portrait of Pablo Meyer" ||| alt="Retrato de Pablo Meyer"
 # --- Enlace discreto en Experiencia ---
-class="cv-link">See the work < ||| class="cv-link">Ver el trabajo <
+<span>the only watch I can afford (for now)</span> ||| <span>el único reloj que me puedo permitir (de momento)</span>
+>a whole year of this, and I'd do it again< ||| >un año entero con esto, y lo repetiría<
+>the one I enjoyed most< ||| >el que más disfruté<
+>still need to test it with real people. It's on my list< ||| >me falta probarla con gente de verdad. La tengo apuntada<
+>this counts as design research, right?< ||| >esto cuenta como investigación de diseño, ¿no?<
+>I read every message myself, promise< ||| >leo todos los mensajes yo, prometido<

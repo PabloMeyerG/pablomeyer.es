@@ -12,7 +12,7 @@ content="Educa Projects dossier, a spread from it and an Instagram post on a pho
 "description": "Social posts, Meta Ads and print dossiers built on one visual system for Educa Projects, 2024 — 2025." ||| "description": "Posts, Meta Ads y dosieres impresos con un mismo sistema visual para Educa Projects, 2024 — 2025."
 ["Graphic design", "Social media", "Meta Ads", "Editorial design"] ||| ["Diseño gráfico", "Redes sociales", "Meta Ads", "Diseño editorial"]
 # --- Hero ---
-Experience · In-house · Education ||| Experiencia · In-house · Educación
+Case 01 · In-house · Education ||| Caso 01 · In-house · Educación
 A year as the in-house designer of a vocational training school in Valencia and Barcelona. ||| Un año como diseñador in-house de un centro de formación profesional en Valencia y Barcelona.
 aria-label="Project details" ||| aria-label="Ficha del proyecto"
 <dt>Role</dt><dd>Graphic design &amp; visual marketing</dd> ||| <dt>Rol</dt><dd>Diseño gráfico y marketing visual</dd>

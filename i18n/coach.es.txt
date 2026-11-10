@@ -11,7 +11,7 @@ content="Coach app screens: Today, active workout and nutrition" ||| content="Pa
 "headline": "Coach — Product Design & UX/UI" ||| "headline": "Coach — Diseño de producto y UX/UI"
 ["Product design", "UX/UI", "Mobile app", "Design system"] ||| ["Diseño de producto", "UX/UI", "App móvil", "Sistema de diseño"]
 # --- Hero ---
-<p class="cx-kicker fade-up">Case 02 · Product redesign · iOS</p> ||| <p class="cx-kicker fade-up">Caso 02 · Rediseño de producto · iOS</p>
+<p class="cx-kicker fade-up">Case 03 · Product redesign · iOS</p> ||| <p class="cx-kicker fade-up">Caso 03 · Rediseño de producto · iOS</p>
 <p class="cx-hero-sub">Training and nutrition for weeks that rarely go to plan.</p> ||| <p class="cx-hero-sub">Entreno y nutrición para semanas que casi nunca salen según el plan.</p>
 aria-label="Project details" ||| aria-label="Datos del proyecto"
 <div><dt>Role</dt><dd>Product design, solo</dd></div> ||| <div><dt>Rol</dt><dd>Diseño de producto, en solitario</dd></div>

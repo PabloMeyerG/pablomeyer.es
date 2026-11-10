@@ -26,7 +26,7 @@ data-meta="Visual experiment" ||| data-meta="Experimento visual"
 data-meta="Social" ||| data-meta="Redes"
 class="pg-piece-meta">Social</span> ||| class="pg-piece-meta">Redes</span>
 # --- Alt ---
-alt="Palo Market Fest poster: food trucks, vinyl records and bold white type on orange" ||| alt="Cartel de Palo Market Fest: food trucks, vinilos y tipografía blanca sobre naranja"
+alt="Palo Market Fest poster in a street billboard: food trucks, vinyl records and bold white type on orange" ||| alt="Cartel de Palo Market Fest en un mupi de calle: food trucks, vinilos y tipografía blanca sobre naranja"
 alt="Editorial spread “Mente de Apple” on Steve Jobs: a black page of body text beside a black-and-white portrait" ||| alt="Doble página editorial «Mente de Apple» sobre Steve Jobs: una página negra de texto junto a un retrato en blanco y negro"
 alt="Retro collage: Steve Jobs leaning over an early Macintosh that says hello, on a neon grid with a runner below" ||| alt="Collage retro: Steve Jobs apoyado sobre un Macintosh antiguo que dice «hello», en una cuadrícula de neón con un corredor debajo"
 alt="Utopick Originals poster: paper-cut cacao illustration above a white label with the paper-boat logo" ||| alt="Cartel de Utopick Originals: ilustración de cacao en papel recortado sobre una etiqueta blanca con el logo del barco de papel"
@@ -34,7 +34,7 @@ alt="Dazed-style cover of Post Malone in a white tank top over pink and orange b
 alt="Gucci-inspired perfume bottle with a floral label on a yellow field of red flowers" ||| alt="Frasco de perfume inspirado en Gucci con etiqueta floral sobre un fondo amarillo de flores rojas"
 alt="FastFood U.S.A. poster: a neon sign over orange halftone stars and stripes, with a burger below" ||| alt="Cartel FastFood U.S.A.: un rótulo de neón sobre barras y estrellas naranjas en semitono, con una hamburguesa debajo"
 alt="LeBron James poster: the number 23 and the quote “I like criticism, it makes you strong” in purple and gold" ||| alt="Cartel de LeBron James: el número 23 y la frase «I like criticism, it makes you strong» en morado y dorado"
-alt="Utopick Caramel chocolate wrapper laid flat: paper-boat logo on a yellow and red pattern, beside the nutrition panel" ||| alt="Envoltorio de chocolate Utopick Caramel desplegado: el logo del barco de papel sobre un patrón amarillo y rojo, junto a la tabla nutricional"
+alt="Utopick Caramel chocolate bar, front, side and back with the nutrition label, between pieces of chocolate and caramel" ||| alt="Tableta de chocolate Utopick Caramel: frontal, lateral y trasera con la tabla nutricional, entre trozos de chocolate y caramelo"
 # --- Nota ---
 >Small projects, quick ideas, different rules.< ||| >Proyectos pequeños, ideas rápidas, otras reglas.<
 >A place to try things without turning every piece into a case study.< ||| >Un sitio para probar cosas sin convertir cada pieza en un caso de estudio.<

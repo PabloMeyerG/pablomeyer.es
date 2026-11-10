@@ -74,7 +74,8 @@
 .cv-edu-col { padding: 36px 30px 36px 0; }
 .cv-side { border-left: 1px solid var(--rule); display: flex; flex-direction: column; }
 .cv-side > div { padding: 36px 30px; }
-.cv-side > div:first-child { border-bottom: 1px solid var(--rule); }
+.cv-side > div:not(:last-child) { border-bottom: 1px solid var(--rule); }
+.cv-off { flex-direction: column; gap: 8px; }
 .cv-edu { list-style: none; display: flex; flex-direction: column; gap: 18px; }
 .cv-edu strong { display: block; font-size: 15px; font-weight: 700; letter-spacing: -0.01em; line-height: 1.4; margin-bottom: 4px; }
 .cv-edu span { font-size: var(--t-small); font-weight: 500; color: var(--gray); }
@@ -218,7 +219,7 @@
    ritmo sin desordenarlo. */
 .pg-grid {
   list-style: none; display: grid; gap: 16px;
-  grid-template-columns: 1fr 2fr 1fr 1fr; grid-auto-flow: dense;
+  grid-template-columns: 1fr 2fr 1fr; grid-auto-flow: dense;
 }
 .pg-shot {
   position: relative; display: block; overflow: hidden;
@@ -446,3 +447,23 @@
   .case .case-media { clip-path: none; }
   .case-media picture { transform: none; }
 }
+
+/* Aficiones bajo la formacion (nov 2026): equilibra las dos columnas
+   del pie de datos y reduce el hueco bajo la foto. */
+.cv-hobbies { margin-top: 36px; padding-top: 32px; border-top: 1px solid var(--rule); }
+
+/* Notas a mano (nov 2026): comentarios de Pablo en el margen. Caveat. */
+.hand { font-family: "Caveat", "Comic Sans MS", cursive; font-weight: 700; line-height: 1.05; }
+.hero-desc strong { padding-bottom: 7px; background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 18' preserveAspectRatio='none'><path d='M4 12 C 60 4, 120 4, 170 9 S 260 15, 296 6' fill='none' stroke='%23F5D000' stroke-width='4' stroke-linecap='round'/></svg>") left bottom / 100% 10px no-repeat; }
+.case-note { display: inline-block; font-size: clamp(22px, 1.9vw, 28px); color: var(--black); rotate: -2deg; margin: -6px 0 16px; }
+.case-note::before { content: "↖ "; }
+.watch-note { position: absolute; z-index: 2; right: 14px; bottom: 30px; display: flex; align-items: flex-end; gap: 4px; pointer-events: none; }
+.watch-note span { font-size: 24px; background: var(--accent); color: #111110; padding: 1px 12px 4px; rotate: -3deg; max-width: 170px; text-align: center; }
+.watch-note svg { width: 70px; height: 40px; overflow: visible; }
+.cv-langs li .li-note { display: block; font-size: 22px; font-weight: 700; color: var(--black); rotate: -1.5deg; margin: 2px 0 6px 14px; }
+.cv-langs li .li-note::before { content: "↑ "; }
+.form-note-hand { display: inline-block; font-size: 24px; color: var(--accent); rotate: -3deg; margin: -18px 0 22px; }
+@media (max-width: 720px) { .watch-note span { font-size: 20px; max-width: 130px; } .watch-note svg { width: 44px; } }
+
+/* Sin nota junto al boton (nov 2026): el boton va a la derecha. */
+.form-footer { justify-content: flex-end; }
