@@ -190,6 +190,6 @@ alt="Phone on a white plinth showing the IKI Instagram profile grid" ||| alt="M�
 aria-label="Closing" ||| aria-label="Cierre"
 <span>Brand Identity / Art Direction / Digital</span> ||| <span>Identidad de marca / Dirección de arte / Digital</span>
 >Next project · 03< ||| >Siguiente proyecto · 03<
-alt="Preview of the Coach App case" ||| alt="Vista previa del proyecto Coach App"
-<span>UX/UI · Product · 2025</span> ||| <span>UX/UI · Producto · 2025</span>
+alt="Preview of the Zone Coffee Shot case" ||| alt="Vista previa del proyecto Zone Coffee Shot"
+<span>Branding · Packaging · 2026</span> ||| <span>Branding · Packaging · 2026</span>
 <span>View case →</span> ||| <span>Ver proyecto →</span>

@@ -1,0 +1,73 @@
+# Zone Coffee Shot — EN ||| ES
+# No se traduce lo que es parte del diseno: textos de la lata y lineas de los anuncios.
+# --- Metadatos ---
+Zone Coffee Shot — Branding &amp; Packaging | Pablo Meyer ||| Zone Coffee Shot — Branding y packaging | Pablo Meyer
+content="Zone Coffee Shot — Branding &amp; Packaging"> ||| content="Zone Coffee Shot — Branding y packaging">
+Zone Coffee Shot is a cold brew brand for runners: one small can per heart-rate zone, with a label ready for print. ||| Zone Coffee Shot es una marca de cold brew para corredores: una lata pequeña por cada zona de pulsaciones, con la etiqueta lista para imprimir.
+A cold brew brand for runners: one small can per heart-rate zone, with a label ready for print. ||| Marca de cold brew para corredores: una lata pequeña por cada zona de pulsaciones, con la etiqueta lista para imprimir.
+A cold brew brand for runners, with a label ready for print. ||| Marca de cold brew para corredores, con la etiqueta lista para imprimir.
+content="Zone Coffee Shot cans seen from every side" ||| content="Latas de Zone Coffee Shot vistas desde todos los lados"
+"headline": "Zone Coffee Shot — Branding & Packaging" ||| "headline": "Zone Coffee Shot — Branding y packaging"
+["Branding", "Packaging", "Campaign"] ||| ["Branding", "Packaging", "Campaña"]
+# --- Hero ---
+>03 — Personal project · 2026< ||| >03 — Proyecto personal · 2026<
+<span>Cold brew for runners</span> ||| <span>Cold brew para corredores</span>
+aria-label="Disciplines" ||| aria-label="Disciplinas"
+<li>Campaign</li> ||| <li>Campaña</li>
+alt="Three Zone cans, 1, 2 and 5, on a fridge shelf" ||| alt="Tres latas Zone, 1, 2 y 5, en la balda de una nevera"
+# --- 01 ---
+>01 — Overview< ||| >01 — Resumen<
+A coffee for the minutes before you run. ||| Un café para los minutos antes de salir a correr.
+Zone Coffee Shot is a cold brew in a small 200 ml can, made to drink just before you head out for a run. ||| Zone Coffee Shot es un cold brew en lata pequeña, de 200 ml, para tomártelo justo antes de salir a correr.
+<dt>Role</dt><dd>Brand &amp; packaging designer</dd> ||| <dt>Rol</dt><dd>Diseñador de marca y packaging</dd>
+<dt>Scope</dt><dd>Naming / Identity / Packaging / Campaign</dd> ||| <dt>Alcance</dt><dd>Naming / Identidad / Packaging / Campaña</dd>
+<dt>Project</dt><dd>Personal project</dd> ||| <dt>Proyecto</dt><dd>Proyecto personal</dd>
+<dt>Year</dt> ||| <dt>Año</dt>
+# --- 02 ---
+>02 — The idea< ||| >02 — La idea<
+It started with <em>my watch.</em> ||| Empezó mirando <em>el reloj.</em>
+Zone 2 is that easy pace you can hold for hours, and I thought it was a great name for a coffee. From there, every can became a zone. ||| La zona 2 es ese ritmo suave que aguantas durante horas, y pensé que era un nombre buenísimo para un café. A partir de ahí, cada lata acabó siendo una zona.
+The silver can stays the same. Only the number and its colour change. ||| La lata plateada no cambia. Solo cambian el número y su color.
+# --- 03 ---
+>03 — The range< ||| >03 — La gama<
+Each can wears the colour your watch gives its zone. ||| Cada lata lleva el color que le da el reloj a su zona.
+If you run, you get it without reading a word. ||| Si corres, la pillas sin leer nada.
+# --- 04 ---
+>04 — Packaging< ||| >04 — Packaging<
+One logo, one number, one band of colour. ||| Un logo, un número y una franja de color.
+alt="Zone 2 can shown from every side: front, side claim, barcode and nutrition table" ||| alt="Lata Zone 2 vista desde todos los lados: frontal, claim lateral, código de barras y tabla nutricional"
+<span>Zone 2 · every side</span><span>200 ml slim can</span> ||| <span>Zone 2 · todos los lados</span><span>Lata slim de 200 ml</span>
+alt="Zone 2 can on a running track at sunrise" ||| alt="Lata Zone 2 sobre el asfalto al amanecer"
+<span>Front</span><span>Logo · number · band</span> ||| <span>Frontal</span><span>Logo · número · franja</span>
+alt="Zone 5 can next to a runner lacing red spikes" ||| alt="Lata Zone 5 junto a un corredor atándose unas zapatillas de clavos rojas"
+<span>Side</span> ||| <span>Lateral</span>
+# --- 05 ---
+>05 — The back< ||| >05 — La parte de atrás<
+Ready to print. ||| Lista para imprimir.
+The part that took me longest. I wanted the can to be printable for real: nutrition table, barcode and UK labelling rules. ||| La parte que más me costó. Me empeñé en que la lata se pudiera imprimir de verdad: con su tabla nutricional, su código de barras y siguiendo la normativa británica.
+<dt>Rules</dt><dd>UK food labelling</dd> ||| <dt>Normativa</dt><dd>Etiquetado alimentario de Reino Unido</dd>
+<dt>Includes</dt><dd>Nutrition table · EAN-13 · recycling marks</dd> ||| <dt>Incluye</dt><dd>Tabla nutricional · EAN-13 · símbolos de reciclaje</dd>
+<dt>Caffeine</dt><dd>40 mg / 100 ml (Zone 2)</dd> ||| <dt>Cafeína</dt><dd>40 mg / 100 ml (Zone 2)</dd>
+<dt>Format</dt><dd>200 ml aluminium can</dd> ||| <dt>Formato</dt><dd>Lata de aluminio de 200 ml</dd>
+the nerdy side of me loved this bit ||| mi lado friki del diseño disfrutó muchísimo con esto
+alt="Flat Zone 2 label: ingredients, nutrition table, logo, side claim, barcode and recycling marks" ||| alt="Etiqueta de Zone 2 en plano: ingredientes, tabla nutricional, logo, claim lateral, código de barras y símbolos de reciclaje"
+<span>Zone 2 · flat label</span><span>Full wrap</span> ||| <span>Zone 2 · etiqueta en plano</span><span>Envolvente completa</span>
+# --- 06 ---
+>06 — Campaign< ||| >06 — Campaña<
+One line per zone. ||| Una frase por zona.
+Same layout for every ad: the line at the top, the logo bottom left, the flavour bottom right. ||| La misma maqueta en todos los anuncios: la frase arriba, el logo abajo a la izquierda y el sabor abajo a la derecha.
+alt="Ad: Easy pace. Strong coffee. A hand holding a Zone 2 can on the road at sunrise" ||| alt="Anuncio: Easy pace. Strong coffee. Una mano sujeta una lata Zone 2 en la carretera al amanecer"
+alt="Ad: Race day. A Zone 5 can on the track next to red spikes" ||| alt="Anuncio: Race day. Una lata Zone 5 en la pista junto a unas zapatillas de clavos rojas"
+alt="Ad: Coffee after dark. A man in a gym holding out a Zone 1 can" ||| alt="Anuncio: Coffee after dark. Un chico en el gimnasio enseña una lata Zone 1"
+# --- 07 ---
+>07 — In context< ||| >07 — En contexto<
+Before the run, after the gym, at the start line. ||| Antes de correr, después del gimnasio y en la línea de salida.
+alt="Runner drinking a Zone 2 can during a street race" ||| alt="Corredor bebiendo una lata Zone 2 durante una carrera popular"
+alt="Point of view: a hand holding a Zone 2 can, sitting on the road" ||| alt="Vista en primera persona: una mano sujeta una lata Zone 2, sentado en el asfalto"
+alt="Man in a gym holding out a Zone 1 decaf can" ||| alt="Chico en el gimnasio enseñando una lata Zone 1 descafeinada"
+Personal project. The photos were generated with AI from my label design. ||| Proyecto personal. Las fotos están generadas con IA a partir de mi diseño de etiqueta.
+# --- Siguiente ---
+>Next project · 04< ||| >Siguiente proyecto · 04<
+alt="Preview of the Coach App case" ||| alt="Vista previa del proyecto Coach App"
+<span>UX/UI · Product · 2025</span> ||| <span>UX/UI · Producto · 2025</span>
+<span>View case →</span> ||| <span>Ver proyecto →</span>

@@ -22,3 +22,4 @@ build projects/iki.html      es/projects/iki.html     iki.es.txt
 build projects/coach.html    es/projects/coach.html   coach.es.txt
 build projects/galeria.html  es/projects/galeria.html galeria.es.txt
 build projects/educa.html    es/projects/educa.html   educa.es.txt
+build projects/zone.html     es/projects/zone.html    zone.es.txt

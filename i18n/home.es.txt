@@ -28,7 +28,7 @@ aria-label="Availability, location, languages and disciplines" ||| aria-label="D
 <li class="fact">Brand Identity · Digital · UX/UI</li> ||| <li class="fact">Identidad de marca · Digital · UX/UI</li>
 # --- Proyectos ---
 >Work.</h2> ||| >Proyectos.</h2>
->3 case studies · Playground< ||| >3 casos de estudio · Playground<
+>4 case studies · Playground< ||| >4 casos de estudio · Playground<
 A year as the in-house designer of a vocational training school: the brand rollout, Meta Ads creatives and printed course dossiers. ||| Un año como diseñador in-house de un centro de formación profesional: el despliegue de la marca, creatividades para Meta Ads y dosieres de curso impresos.
 >In-house designer< ||| >Diseñador in-house<
 >In-house work< ||| >Trabajo in-house<
@@ -121,3 +121,11 @@ alt="Portrait of Pablo Meyer" ||| alt="Retrato de Pablo Meyer"
 >still need to test it with real people. It's on my list< ||| >me falta probarla con gente de verdad. La tengo apuntada<
 >this counts as design research, right?< ||| >esto cuenta como investigación de diseño, ¿no?<
 >I read every message myself, promise< ||| >leo todos los mensajes yo, prometido<
+
+# --- Caso 03 · Zone Coffee Shot ---
+alt="Zone Coffee Shot — the can seen from every side" ||| alt="Zone Coffee Shot — la lata vista desde todos los lados"
+I wanted it printable for real ||| quería que se pudiera imprimir de verdad
+A cold brew brand for runners: one small can per heart-rate zone, with a label ready for print. ||| Una marca de cold brew para corredores: una lata pequeña por cada zona de pulsaciones, con la etiqueta lista para imprimir.
+>Brand &amp; packaging designer< ||| >Diseñador de marca y packaging<
+>Personal project< ||| >Proyecto personal<
+<span class="tag">Campaign</span> ||| <span class="tag">Campaña</span>
