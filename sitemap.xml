@@ -96,4 +96,20 @@
     <lastmod>2026-11-28</lastmod>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://pablomeyer.es/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pablomeyer.es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pablomeyer.es/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pablomeyer.es/privacy.html"/>
+    <lastmod>2026-11-28</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://pablomeyer.es/es/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pablomeyer.es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pablomeyer.es/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pablomeyer.es/privacy.html"/>
+    <lastmod>2026-11-28</lastmod>
+    <priority>0.3</priority>
+  </url>
 </urlset>
