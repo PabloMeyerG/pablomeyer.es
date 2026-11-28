@@ -748,3 +748,86 @@ a:hover .arr{transform:translateX(5px)}
 html.edge-dark{background:var(--ink)}
 @media (hover:none),(max-width:760px){html.edge-dark .hd{background-color:var(--ink)}}
 .hd{transition:color .3s var(--ease),background-color .3s var(--ease)}
+
+/* ════════ Mobile pass 2 ════════ */
+@media (max-width:760px){
+  /* home hero: everything centred */
+  .hero-top{text-align:center}
+  .hero-lede{font-size:16px}
+  /* tighter rhythm */
+  .ix-sec{padding-top:64px}
+  .ix-sec.dark{margin-top:64px;padding-bottom:64px}
+  .ix-lead{padding:64px var(--pad) 40px}
+  .ix-lead>p{font-size:30px}
+  .ix-lead .facts{margin-top:36px}
+  .ix-h{margin-bottom:28px}
+  .ix-h h2{font-size:34px}
+  .ix-h p{font-size:16px}
+  .ix-quote{padding-top:64px;gap:24px}
+  .ix-quote h2{font-size:32px}
+  .ix-quote p{font-size:16px}
+  .ix-row{padding:16px 0 20px}
+  .ix-row p{font-size:16px}
+  .ix-rules li{padding:16px 0}
+  .ix-rules p{font-size:15px}
+  /* images never taller than ~2/3 of the screen */
+  .ix-split>img{max-height:62svh;aspect-ratio:4/5}
+  .ix-split>img.phone{max-height:62svh;width:auto}
+  .ix-quote>img{max-height:62svh;aspect-ratio:4/5}
+  .ix-row-m img,.ix-tile{aspect-ratio:16/10}
+  /* posters and ads: swipe instead of stacking */
+  .posters,.ix-grid3{display:grid;grid-auto-flow:column;grid-auto-columns:72vw;grid-template-columns:none;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 calc(-1 * var(--pad));padding:0 var(--pad) 6px}
+  .posters>*,.ix-grid3>*{scroll-snap-align:start}
+  .ix-cards{grid-auto-columns:72vw}
+  .ix-cards.phones{grid-auto-columns:52vw}
+  .ix-cards.land{grid-auto-columns:84vw}
+  /* home about: shorter portrait */
+  .portrait img{aspect-ratio:4/5;max-height:66svh;object-position:50% 20%}
+  /* home work cards a touch shorter */
+  .card .c-img img,.card img{max-height:58svh;object-fit:cover}
+  .contact{padding-bottom:48px}
+}
+@media (max-width:760px){
+  .hero-mid,.hero-name,.hero-name .hn,.hero-top,.hero-lede{text-align:center !important}
+  .hero-mid{left:0;right:0}
+  .hero-top{left:var(--pad);right:var(--pad);transform:none;width:auto;margin:0}
+}
+
+/* ════════ Mobile: fixed black header, drop-down menu, readable timeline ════════ */
+@media (max-width:760px){
+  /* header: always black, no colour changes while scrolling */
+  .hd,.hd.on-light,.hd.on-img,.hd.on-bar,.hd.scrolled{background:var(--ink) !important;color:var(--paper) !important;transition:none}
+  .hd::before{display:none !important}
+  .hd .lang a{color:inherit}
+
+  /* burger: two bars that cross, like the old site */
+  .menu-btn{position:relative;width:44px;height:44px;margin-right:-10px;font-size:0;color:var(--paper)}
+  .menu-btn::before,.menu-btn::after{content:"";position:absolute;left:12px;right:12px;height:3px;border-radius:2px;background:currentColor;transition:transform .25s var(--ease)}
+  .menu-btn::before{top:17px}
+  .menu-btn::after{top:24px}
+  .menu-btn[aria-expanded="true"]::before{transform:translateY(3.5px) rotate(45deg)}
+  .menu-btn[aria-expanded="true"]::after{transform:translateY(-3.5px) rotate(-45deg)}
+
+  /* menu: a card that drops from the header */
+  .menu{inset:auto;top:calc(var(--hh) + 8px);left:var(--pad);right:var(--pad);bottom:auto;
+        background:var(--paper);color:var(--ink);border-radius:24px;padding:14px 18px 18px;
+        display:flex;flex-direction:column;gap:6px;justify-content:flex-start;
+        box-shadow:0 0 0 100vmax rgba(0,0,0,0);
+        opacity:0;visibility:hidden;transform:translateY(-10px);
+        transition:opacity .25s var(--ease),transform .25s var(--ease),visibility 0s linear .25s,box-shadow .25s var(--ease)}
+  .menu.open{opacity:1;visibility:visible;transform:none;transition-delay:0s;box-shadow:0 0 0 100vmax rgba(0,0,0,.45)}
+  .menu ul{display:flex;flex-direction:column;gap:2px}
+  .menu li a{display:flex;align-items:center;justify-content:center;min-height:52px;border-radius:14px;font-size:22px;font-weight:800;letter-spacing:-.02em;line-height:1.1;padding:4px 10px;background:none}
+  .menu li a:active,.menu li a:hover{background:rgba(0,0,0,.05)}
+  .menu p{margin-top:8px;padding-top:12px;border-top:1px solid var(--rule);text-align:center;color:var(--mute);font-size:13px}
+
+  /* timeline: a simple list with the dates on the right */
+  .tl-years{display:none !important}
+  .tl-row::after{display:none !important;content:none}
+  .tl-row{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:14px;align-items:start;padding:14px 0}
+  .tl-lbl{grid-column:1 !important;grid-row:1 !important;margin:0;padding:0}
+  .tl-lbl b{font-size:16px}
+  .tl-lbl span{font-size:14px}
+  .tl-bar{grid-column:2 !important;grid-row:1 !important;height:auto;min-height:26px;padding:4px 9px;font-size:12px;justify-self:end;align-self:start;white-space:nowrap}
+  .tl-key{display:none}
+}
