@@ -74,8 +74,8 @@
   <p class="title" data-es="Esta página no existe.">This page does not exist.</p>
   <p class="desc" data-es="O la dirección está mal escrita o la página se ha movido. El portfolio sigue donde estaba: vuelve al inicio o escríbeme directamente.">Either the URL is mistyped or the page has moved. The portfolio itself is still right where it was — head back home, or write to me directly.</p>
   <div class="actions">
-    <a href="/" class="btn-primary" data-es="← Volver al inicio" data-es-href="/es/">← Back home</a>
-    <a href="/#contact" class="btn-secondary" data-es="Escríbeme" data-es-href="/es/#contact">Write to me</a>
+    <a href="/en/" class="btn-primary" data-es="← Volver al inicio" data-es-href="/">← Back home</a>
+    <a href="/en/#contact" class="btn-secondary" data-es="Escríbeme" data-es-href="/#contact">Write to me</a>
   </div>
 </main>
 
@@ -89,8 +89,8 @@
   if (yearEl) yearEl.textContent = new Date().getFullYear();
 
   /* GitHub Pages sirve esta misma 404 para cualquier ruta que no existe.
-     Si la ruta pedida estaba bajo /es/, la pagina se pasa al castellano. */
-  if (/^\/es(\/|$)/.test(location.pathname)) {
+     El castellano es el idioma por defecto; solo bajo /en/ se queda en ingles. */
+  if (!/^\/en(\/|$)/.test(location.pathname)) {
     document.documentElement.lang = 'es';
     document.title = '404 — Página no encontrada · Pablo Meyer';
     document.querySelectorAll('[data-es]').forEach(el => { el.textContent = el.dataset.es; });

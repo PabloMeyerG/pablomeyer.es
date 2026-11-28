@@ -2,112 +2,112 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://pablomeyer.es/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pablomeyer.es/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://pablomeyer.es/es/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pablomeyer.es/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pablomeyer.es/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pablomeyer.es/"/>
     <lastmod>2026-11-28</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://pablomeyer.es/es/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pablomeyer.es/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://pablomeyer.es/es/"/>
+    <loc>https://pablomeyer.es/en/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pablomeyer.es/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pablomeyer.es/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pablomeyer.es/"/>
     <lastmod>2026-11-28</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://pablomeyer.es/iki.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pablomeyer.es/iki.html"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://pablomeyer.es/es/iki.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pablomeyer.es/iki.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pablomeyer.es/en/iki.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pablomeyer.es/iki.html"/>
     <lastmod>2026-11-28</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://pablomeyer.es/es/iki.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pablomeyer.es/iki.html"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://pablomeyer.es/es/iki.html"/>
+    <loc>https://pablomeyer.es/en/iki.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pablomeyer.es/iki.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pablomeyer.es/en/iki.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pablomeyer.es/iki.html"/>
     <lastmod>2026-11-28</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://pablomeyer.es/zone.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pablomeyer.es/zone.html"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://pablomeyer.es/es/zone.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pablomeyer.es/zone.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pablomeyer.es/en/zone.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pablomeyer.es/zone.html"/>
     <lastmod>2026-11-28</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://pablomeyer.es/es/zone.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pablomeyer.es/zone.html"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://pablomeyer.es/es/zone.html"/>
+    <loc>https://pablomeyer.es/en/zone.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pablomeyer.es/zone.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pablomeyer.es/en/zone.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pablomeyer.es/zone.html"/>
     <lastmod>2026-11-28</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://pablomeyer.es/educa.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pablomeyer.es/educa.html"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://pablomeyer.es/es/educa.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pablomeyer.es/educa.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pablomeyer.es/en/educa.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pablomeyer.es/educa.html"/>
     <lastmod>2026-11-28</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://pablomeyer.es/es/educa.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pablomeyer.es/educa.html"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://pablomeyer.es/es/educa.html"/>
+    <loc>https://pablomeyer.es/en/educa.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pablomeyer.es/educa.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pablomeyer.es/en/educa.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pablomeyer.es/educa.html"/>
     <lastmod>2026-11-28</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://pablomeyer.es/coach.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pablomeyer.es/coach.html"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://pablomeyer.es/es/coach.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pablomeyer.es/coach.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pablomeyer.es/en/coach.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pablomeyer.es/coach.html"/>
     <lastmod>2026-11-28</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://pablomeyer.es/es/coach.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pablomeyer.es/coach.html"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://pablomeyer.es/es/coach.html"/>
+    <loc>https://pablomeyer.es/en/coach.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pablomeyer.es/coach.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pablomeyer.es/en/coach.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pablomeyer.es/coach.html"/>
     <lastmod>2026-11-28</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://pablomeyer.es/playground.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pablomeyer.es/playground.html"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://pablomeyer.es/es/playground.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pablomeyer.es/playground.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pablomeyer.es/en/playground.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pablomeyer.es/playground.html"/>
     <lastmod>2026-11-28</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://pablomeyer.es/es/playground.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pablomeyer.es/playground.html"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://pablomeyer.es/es/playground.html"/>
+    <loc>https://pablomeyer.es/en/playground.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pablomeyer.es/playground.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pablomeyer.es/en/playground.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pablomeyer.es/playground.html"/>
     <lastmod>2026-11-28</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://pablomeyer.es/privacy.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pablomeyer.es/privacy.html"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://pablomeyer.es/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pablomeyer.es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pablomeyer.es/en/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pablomeyer.es/privacy.html"/>
     <lastmod>2026-11-28</lastmod>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://pablomeyer.es/es/privacy.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pablomeyer.es/privacy.html"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://pablomeyer.es/es/privacy.html"/>
+    <loc>https://pablomeyer.es/en/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pablomeyer.es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pablomeyer.es/en/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pablomeyer.es/privacy.html"/>
     <lastmod>2026-11-28</lastmod>
     <priority>0.3</priority>
