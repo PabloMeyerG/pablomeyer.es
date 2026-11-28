@@ -1,6 +1,5 @@
-# GitHub Pages (Jekyll): la web es HTML estatico. Esto solo evita que se
-# publiquen las notas internas y las tablas de traduccion; siguen en el repo.
+# GitHub Pages (Jekyll): la web es HTML estatico.
+# _archivo/ (la web anterior) no se publica: Jekyll ignora las carpetas que
+# empiezan por «_». Aqui solo se excluyen notas que no son contenido.
 exclude:
-  - DEPLOY.md
-  - ADD-PROJECT.md
-  - i18n
+  - "*.md"

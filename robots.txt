@@ -1,11 +1,10 @@
 # robots.txt — pablomeyer.es
 # Indexacion completa, incluidos buscadores y asistentes de IA: el
-# portfolio existe para que lo encuentren. Solo se excluyen el PDF del CV
-# y las tablas de traduccion (/i18n/), que no son contenido.
+# portfolio existe para que lo encuentren. Solo se excluyen los PDF del CV,
+# que no son contenido.
 
 User-agent: *
 Allow: /
 Disallow: /assets/downloads/
-Disallow: /i18n/
 
 Sitemap: https://pablomeyer.es/sitemap.xml

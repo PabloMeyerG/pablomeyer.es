@@ -12,9 +12,15 @@
 <meta name="theme-color" content="#111110">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/css/base.css">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
+  /* Autonomo: no depende de ningun CSS del sitio, asi sobrevive a cualquier rediseno */
+  :root { --black: #0B0B0B; --white: #F4F2EC; --accent: #F5D000; --container: 1328px; --rule-dark: rgba(255,255,255,0.13); --dur-fast: 0.2s; }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif; -webkit-font-smoothing: antialiased; }
+  .btn-primary, .btn-secondary { display: inline-flex; align-items: center; gap: 8px; padding: 14px 24px; border-radius: 50px; font-size: 15px; font-weight: 700; text-decoration: none; border: 1.5px solid transparent; transition: background var(--dur-fast), color var(--dur-fast), border-color var(--dur-fast); }
+  .btn-primary { background: var(--accent); color: var(--black); }
+  :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
   /* Mismo lenguaje editorial que el resto del sitio: sin degradados ni halos */
   body {
     background: var(--black); color: var(--white);

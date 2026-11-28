@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="es"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Coach — Diseño de producto y UX/UI | Pablo Meyer</title>
+<meta name="description" content="Rediseño de Coach, una app de fitness adaptativa centrada en entrenamiento, nutrición y progreso. Diseño de producto y UX/UI de Pablo Meyer.">
+<meta name="author" content="Pablo Meyer">
+<meta name="robots" content="index, follow, max-image-preview:large">
+
+<!-- Canonical -->
+<link rel="canonical" href="https://pablomeyer.es/es/projects/coach.html">
+<link rel="alternate" hreflang="en" href="https://pablomeyer.es/projects/coach.html">
+<link rel="alternate" hreflang="es" href="https://pablomeyer.es/es/projects/coach.html">
+<link rel="alternate" hreflang="x-default" href="https://pablomeyer.es/projects/coach.html">
+
+<!-- Open Graph -->
+<meta property="og:type" content="article">
+<meta property="og:title" content="Coach — Diseño de producto y UX/UI | Pablo Meyer">
+<meta property="og:description" content="Rediseño de Coach, una app de fitness adaptativa centrada en entrenamiento, nutrición y progreso.">
+<meta property="og:image" content="https://pablomeyer.es/assets/img/projects/coach/og-coach.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Pantallas de la app Coach: Hoy, entreno en curso y nutrición">
+<meta property="og:url" content="https://pablomeyer.es/es/projects/coach.html">
+<meta property="og:locale" content="es_ES">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:site_name" content="Pablo Meyer">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Coach — Diseño de producto y UX/UI | Pablo Meyer">
+<meta name="twitter:description" content="Rediseño de Coach, una app de fitness adaptativa centrada en entrenamiento, nutrición y progreso.">
+<meta name="twitter:image" content="https://pablomeyer.es/assets/img/projects/coach/og-coach.jpg">
+
+<!-- Favicons -->
+<link rel="icon" type="image/svg+xml" href="../../../../favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="../../../../favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../../../../icon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../../../../apple-touch-icon.png">
+<meta name="theme-color" content="#111110">
+
+<!-- Schema.org · CreativeWork -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "name": "Coach",
+  "headline": "Coach — Diseño de producto y UX/UI",
+  "description": "Rediseño de Coach, una app de fitness adaptativa centrada en entrenamiento, nutrición y progreso.",
+  "image": "https://pablomeyer.es/assets/img/projects/coach/og-coach.jpg",
+  "datePublished": "2026",
+  "url": "https://pablomeyer.es/es/projects/coach.html",
+  "inLanguage": "es",
+  "creator": {
+    "@type": "Person",
+    "name": "Pablo Meyer",
+    "url": "https://pablomeyer.es/"
+  },
+  "about": ["Diseño de producto", "UX/UI", "App móvil", "Sistema de diseño"]
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400&amp;display=swap" rel="stylesheet">
+<link rel="preload" as="image" type="image/avif" href="../../../../assets/img/projects/coach/mockups/trio-dark-workout.avif" fetchpriority="high">
+<link rel="stylesheet" href="../../assets/css/base.css">
+<link rel="stylesheet" href="../../projects/project.css">
+<link rel="stylesheet" href="../../projects/coach.css">
+<noscript><style>.fade-up{opacity:1!important;transform:none!important}.cx-scope-big s::after{transform:none!important}</style></noscript>
+</head>
+<body>
+
+<a href="#main" class="skip-link">Saltar al contenido</a>
+
+<div class="scroll-progress" id="scroll-progress" style="width: 0%;"></div>
+
+<nav class="nav-hero nav-case" aria-label="Principal">
+<div class="nav-bar">
+<div class="nav-start">
+<a href="../#coach" class="nav-back" data-back aria-label="Volver a proyectos"><span class="nav-back-arrow" aria-hidden="true">←</span> Volver</a>
+<div class="nav-lang nav-lang--mini"><a href="../../projects/coach.html" hreflang="en" lang="en" title="View this page in English" data-lang-switch>EN</a></div>
+</div>
+<a href="../" class="nav-logo" aria-label="Pablo Meyer — Inicio">
+<img src="../../../../assets/icons/logo-marca.svg" alt="" class="nav-logo-mark" width="58" height="58">
+</a>
+<div class="nav-end">
+<div class="nav-lang" role="group" aria-label="Idioma">
+<a href="../../projects/coach.html" hreflang="en" lang="en" title="English" data-lang-switch>EN</a><span class="nav-lang-sep" aria-hidden="true">/</span><a href="coach.html" hreflang="es" lang="es" title="Español" aria-current="true" data-lang-switch>ES</a>
+</div>
+<a href="../#contact" class="nav-cta">Hablemos</a>
+</div>
+</div>
+</nav>
+
+<main id="main" class="cx">
+
+<!-- ============================================================
+     Coach como presentacion de producto (2026-10-02).
+     Todo en el negro de la app. El recorrido central (.cx-tour) fija
+     un iPhone mientras los pasos pasan al lado; en movil el iPhone se
+     queda arriba y los pasos pasan debajo.
+     ============================================================ -->
+
+<!-- Hero -->
+<header class="cx-hero">
+  <div class="container">
+    <p class="cx-kicker fade-up">Caso 03 · Rediseño de producto · iOS</p>
+    <h1 class="cx-title"><span class="cx-title-in">Coach</span></h1>
+    <div class="cx-hero-row fade-up">
+      <p class="cx-hero-sub">Entreno y nutrición para semanas que casi nunca salen según el plan.</p>
+      <dl class="cx-ficha" aria-label="Datos del proyecto">
+        <div><dt>Rol</dt><dd>Diseño de producto, en solitario</dd></div>
+        <div><dt>Fechas</dt><dd>Proyecto 2024 · Rediseño 2026</dd></div>
+        <div><dt>Plataforma</dt><dd>iOS</dd></div>
+        <div><dt>Herramientas</dt><dd>Figma</dd></div>
+      </dl>
+    </div>
+  </div>
+  <figure class="cx-bleed cx-hero-shot">
+    <picture><source type="image/avif" srcset="../../../../assets/img/projects/coach/mockups/trio-dark-workout.avif"><img src="../../../../assets/img/projects/coach/mockups/trio-dark-workout.jpg" width="1672" height="940" alt="Tres pantallas de Coach sobre fondo oscuro: Hoy, una serie de press de hombro en curso y el descanso" fetchpriority="high" decoding="async"></picture>
+  </figure>
+</header>
+
+<!-- 01 · El problema: manifiesto que se enciende palabra a palabra -->
+<section class="cx-sec" aria-labelledby="cx-problem">
+  <div class="container">
+    <p class="cx-chap fade-up"><span>01</span>El problema</p>
+    <h2 class="visually-hidden" id="cx-problem">Demasiado producto, poco foco</h2>
+    <p class="cx-reveal" data-reveal>En 2024 Coach intentaba abarcar a la vez entreno, nutrición, progreso, funciones sociales y comunidad. Para el rediseño de 2026 lo recorté a lo que la gente pedía en la investigación, y le di a cada pantalla un solo trabajo.</p>
+
+    <div class="cx-scope-wrap">
+      <p class="eyebrow fade-up">Alcance, 2024 → 2026</p>
+      <p class="cx-scope-big fade-up" aria-label="Alcance original: entrenamiento, nutrición, social, progreso, comunidad. Se mantienen: entrenamiento, nutrición y progreso.">
+        <span>Entreno</span> <span>Nutrición</span> <s>Social</s> <span>Progreso</span> <s>Comunidad</s>
+      </p>
+    </div>
+
+    <div class="cx-problem-grid">
+      <ol class="cx-questions">
+        <li class="fade-up"><span class="cx-qnum" aria-hidden="true">01</span><span class="cx-k">Hoy</span><p>¿Qué hago hoy?</p><small>Investigación: rutinas claras y guía.</small></li>
+        <li class="fade-up"><span class="cx-qnum" aria-hidden="true">02</span><span class="cx-k">Nutrición</span><p>¿Cómo voy hoy?</p><small>Investigación: un registro diario sencillo.</small></li>
+        <li class="fade-up"><span class="cx-qnum" aria-hidden="true">03</span><span class="cx-k">Progreso</span><p>¿Cómo va mi semana?</p><small>Investigación: señales visibles de mejora.</small></li>
+      </ol>
+      <table class="cx-changes fade-up">
+        <caption class="eyebrow">Qué cambió</caption>
+        <thead><tr><th scope="col"><span class="visually-hidden">Área</span></th><th scope="col">2024</th><th scope="col">2026</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Inicio</th><td>Primero el resumen de calorías</td><td>Primero el próximo entreno</td></tr>
+          <tr><th scope="row">Navegación</th><td>Cinco pestañas</td><td>Tres pestañas</td></tr>
+          <tr><th scope="row">Duración</th><td>Estimación fija</td><td>20, 32 o 45 min</td></tr>
+          <tr><th scope="row">Registro de comidas</th><td>Tabla nutricional completa</td><td>Cantidad y macros</td></tr>
+          <tr><th scope="row">Color</th><td>Amarillo y rosa neón</td><td>Amarillo solo para la acción</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- Banda a sangre -->
+<section class="cx-band" aria-label="Pantallas de Coach: entreno, nutrición y progreso">
+  <figure class="cx-bleed">
+    <picture><source type="image/avif" srcset="../../../../assets/img/projects/coach/mockups/five-dark-system.avif"><img src="../../../../assets/img/projects/coach/mockups/five-dark-system.jpg" width="1672" height="940" alt="Cinco pantallas de Coach sobre pedestales: nutrición, progreso, Hoy, descanso y entreno en curso" loading="lazy" decoding="async"></picture>
+  </figure>
+</section>
+
+<!-- 02 · El producto: recorrido con el iPhone fijo -->
+<section class="cx-sec cx-sec--tour" aria-labelledby="cx-product">
+  <div class="container">
+    <p class="cx-chap fade-up"><span>02</span>El producto</p>
+    <h2 class="cx-h2 cx-h2--lead fade-up" id="cx-product">Una semana con Coach, pantalla a pantalla.</h2>
+  </div>
+
+  <div class="container cx-tour" data-tour>
+    <div class="cx-tour-phone">
+      <div class="cx-device">
+        <div class="cx-device-screen">
+          <figure class="cx-shot is-active" data-step="1"><picture><source type="image/avif" srcset="../../../../assets/img/projects/coach/app/onb-goal.avif"><img src="../../../../assets/img/projects/coach/app/onb-goal.jpg" width="402" height="874" alt="Onboarding, paso 2 de 4: elegir objetivo, con ganar fuerza seleccionado" loading="lazy" decoding="async"></picture></figure>
+          <figure class="cx-shot cx-anno" data-step="2" data-anno>
+            <picture><source type="image/avif" srcset="../../../../assets/img/projects/coach/app/today.avif"><img src="../../../../assets/img/projects/coach/app/today.jpg" width="402" height="874" alt="Pantalla Hoy: primero la tarjeta del próximo entreno, después la racha semanal y las calorías quemadas y consumidas" loading="lazy" decoding="async"></picture>
+            <span class="cx-anno-box" data-n="1" style="--x: 4%; --y: 17.7%; --w: 92%; --h: 31%;" aria-hidden="true"></span>
+            <span class="cx-anno-box" data-n="2" style="--x: 8%; --y: 24.4%; --w: 76%; --h: 4.8%;" aria-hidden="true"></span>
+            <span class="cx-anno-box" data-n="3" style="--x: 4%; --y: 51%; --w: 92%; --h: 13.1%;" aria-hidden="true"></span>
+            <span class="cx-anno-box" data-n="4" style="--x: 4%; --y: 66.3%; --w: 92%; --h: 10.4%;" aria-hidden="true"></span>
+            <span class="cx-anno-box" data-n="5" style="--x: 5%; --y: 88.8%; --w: 90%; --h: 7.4%;" aria-hidden="true"></span>
+            <span class="cx-anno-dot" data-n="1" style="--x: 91.5%; --y: 21.6%;" aria-hidden="true">1</span>
+            <span class="cx-anno-dot" data-n="2" style="--x: 89%; --y: 26.8%;" aria-hidden="true">2</span>
+            <span class="cx-anno-dot" data-n="3" style="--x: 50%; --y: 54.1%;" aria-hidden="true">3</span>
+            <span class="cx-anno-dot" data-n="4" style="--x: 50%; --y: 71.5%;" aria-hidden="true">4</span>
+            <span class="cx-anno-dot" data-n="5" style="--x: 93%; --y: 92.4%;" aria-hidden="true">5</span>
+          </figure>
+          <figure class="cx-shot" data-step="3"><picture><source type="image/avif" srcset="../../../../assets/img/projects/coach/app/workout-overview.avif"><img src="../../../../assets/img/projects/coach/app/workout-overview.jpg" width="402" height="874" alt="Resumen del entreno: por qué hoy, duración y un selector de 20, 32 o 45 minutos con 32 elegido" loading="lazy" decoding="async"></picture></figure>
+          <figure class="cx-shot" data-step="4"><picture><source type="image/avif" srcset="../../../../assets/img/projects/coach/app/workout-active.avif"><img src="../../../../assets/img/projects/coach/app/workout-active.jpg" width="402" height="874" alt="Entreno en curso: ilustración del press de hombro, serie 2 de 3, 10 repeticiones, 9 kg y botón de serie hecha" loading="lazy" decoding="async"></picture></figure>
+          <figure class="cx-shot" data-step="5"><picture><source type="image/avif" srcset="../../../../assets/img/projects/coach/app/workout-rest.avif"><img src="../../../../assets/img/projects/coach/app/workout-rest.jpg" width="402" height="874" alt="Temporizador de descanso: quedan 37 segundos de 1 minuto, siguiente serie de press de hombro" loading="lazy" decoding="async"></picture></figure>
+          <figure class="cx-shot" data-step="6"><picture><source type="image/avif" srcset="../../../../assets/img/projects/coach/app/workout-complete.avif"><img src="../../../../assets/img/projects/coach/app/workout-complete.jpg" width="402" height="874" alt="Entreno completado: 33 minutos, 8 de 8 ejercicios y valoración del 1 al 5, con Good seleccionado" loading="lazy" decoding="async"></picture></figure>
+          <figure class="cx-shot" data-step="7"><picture><source type="image/avif" srcset="../../../../assets/img/projects/coach/app/nutrition.avif"><img src="../../../../assets/img/projects/coach/app/nutrition.jpg" width="402" height="874" alt="Pantalla de nutrición: anillo de 1.640 de 2.300 kcal, calorías quemadas y restantes, y barras de macros" loading="lazy" decoding="async"></picture></figure>
+          <figure class="cx-shot" data-step="8"><picture><source type="image/avif" srcset="../../../../assets/img/projects/coach/app/food-detail.avif"><img src="../../../../assets/img/projects/coach/app/food-detail.jpg" width="402" height="874" alt="Salmón a la plancha: selector de cantidad con atajos, macros, comida del día y botón para añadir a la cena" loading="lazy" decoding="async"></picture></figure>
+          <figure class="cx-shot" data-step="9"><picture><source type="image/avif" srcset="../../../../assets/img/projects/coach/app/progress.avif"><img src="../../../../assets/img/projects/coach/app/progress.jpg" width="402" height="874" alt="Pantalla de progreso: gráfico semanal de calorías quemadas, entrenos, tiempo activo, media diaria y racha" loading="lazy" decoding="async"></picture></figure>
+        </div>
+      </div>
+      <p class="cx-tour-count" aria-hidden="true"><span data-tour-count>01</span><i>/ 09</i></p>
+    </div>
+
+    <ol class="cx-tour-steps">
+      <li class="cx-step" data-step="1">
+        <p class="cx-step-k">Onboarding</p>
+        <h3 class="cx-step-h">Cuatro respuestas y un plan.</h3>
+        <p class="cx-step-p">Experiencia, objetivo, días disponibles y dónde entrena el usuario. Conectar Apple Health es opcional. La primera semana sale de esas respuestas y sigue cambiando con su agenda y lo que va contando.</p>
+      </li>
+      <li class="cx-step" data-step="2">
+        <p class="cx-step-k">Hoy</p>
+        <h3 class="cx-step-h">Una respuesta clara: ¿qué hago hoy?</h3>
+        <p class="cx-step-p">El inicio de 2024 abría con calorías. En 2026 abre con el próximo entreno y el motivo por el que Coach lo ha elegido.</p>
+        <ol class="cx-legend" aria-label="Notas sobre la pantalla Hoy">
+          <li data-n="1"><b>Primero, el próximo entreno</b><span>Duración, ejercicios e intensidad, con Start a un toque.</span></li>
+          <li data-n="2"><b>El motivo en una línea</b><span>Un plan que cambia solo tiene que explicar por qué.</span></li>
+          <li data-n="3"><b>La racha, contra la semana</b><span>Cuatro de cinco entrenos previstos hechos.</span></li>
+          <li data-n="4"><b>Quemadas y consumidas, juntas</b><span>Entreno y comida en una pantalla; el detalle está en cada pestaña.</span></li>
+          <li data-n="5"><b>Tres pestañas</b><span>Hoy, Nutrición y Progreso. La versión de 2024 tenía cinco.</span></li>
+        </ol>
+      </li>
+      <li class="cx-step" data-step="3">
+        <p class="cx-step-k">Antes de empezar</p>
+        <h3 class="cx-step-h">La sesión cabe en el tiempo que hay.</h3>
+        <p class="cx-step-p">Un plan de 45 minutos no sirve si el usuario solo tiene 20. La sesión se acorta o se alarga sin perder su foco.</p>
+        <p class="cx-times" aria-label="Duración de la sesión: 20, 32 o 45 minutos"><span>20</span><span class="is-on">32</span><span>45</span><small>min</small></p>
+      </li>
+      <li class="cx-step" data-step="4">
+        <p class="cx-step-k">Durante una serie</p>
+        <h3 class="cx-step-h">Menos interfaz cuando más importa la atención.</h3>
+        <p class="cx-step-p">Serie, repeticiones, peso y lo que viene después, con controles grandes y Set done como acción principal.</p>
+      </li>
+      <li class="cx-step" data-step="5">
+        <p class="cx-step-k">Entre series</p>
+        <h3 class="cx-step-h">El descanso también es plan.</h3>
+        <p class="cx-step-p">Un temporizador de un minuto, la siguiente serie ya cargada y +15 s para cuando la última costó más de lo previsto.</p>
+      </li>
+      <li class="cx-step" data-step="6">
+        <p class="cx-step-k">Después</p>
+        <h3 class="cx-step-h">El plan aprende de cada sesión.</h3>
+        <p class="cx-step-p">Una valoración del 1 al 5 da forma al siguiente entreno. Parar antes guarda lo hecho y reequilibra el resto de la semana.</p>
+      </li>
+      <li class="cx-step" data-step="7">
+        <p class="cx-step-k">Nutrición</p>
+        <h3 class="cx-step-h">Nutrición sin base de datos de calorías.</h3>
+        <p class="cx-step-p">Calorías, macros y comidas del día. Los objetivos siguen al plan, con más calorías e hidratos los días de entreno.</p>
+        <div class="cx-msg"><span>Mensaje de la app · día de tren superior</span><p>Te faltan 42 g de proteína. Una cena con salmón o pollo lo cubre.</p></div>
+      </li>
+      <li class="cx-step" data-step="8">
+        <p class="cx-step-k">Registro de comidas</p>
+        <h3 class="cx-step-h">Menos decisiones para añadir una comida.</h3>
+        <p class="cx-step-p">El test de usabilidad de 2024 señaló el registro de comidas. Ahora los alimentos recientes aparecen sobre el buscador, y cantidad, macros y comida caben en una pantalla, con la proteína del día actualizada antes de añadir.</p>
+      </li>
+      <li class="cx-step" data-step="9">
+        <p class="cx-step-k">Progreso</p>
+        <h3 class="cx-step-h">Una vista semanal del esfuerzo y la constancia.</h3>
+        <p class="cx-step-p">Las calorías quemadas encabezan la semana. Entrenos, tiempo activo, media diaria y racha aportan el contexto.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- Video del producto: se muestra solo si existe el archivo (ver coach.js) -->
+<section class="cx-sec cx-video" data-video-slot hidden>
+  <div class="container">
+    <figure class="cx-video-fig">
+      <video muted loop playsinline preload="none" width="402" height="874" data-src="../../assets/video/coach-demo.mp4" poster="../../../../assets/img/projects/coach/app/today.jpg" aria-label="Recorrido breve por Coach: de Hoy a un entreno en curso"></video>
+      <figcaption>Coach en movimiento.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- 03 · Antes / despues: comparador deslizable -->
+<section class="cx-sec" aria-labelledby="cx-ba">
+  <div class="container cx-ba-grid">
+    <div class="cx-text fade-up">
+      <p class="cx-chap"><span>03</span>2024 → 2026</p>
+      <h2 class="cx-h2" id="cx-ba">Antes y después.</h2>
+      <p class="cx-p">Arrastra el tirador para comparar el inicio de 2024 con la pantalla Hoy de 2026. El resumen de calorías, el rosa neón y las cinco pestañas ya no están.</p>
+      <p class="cx-ba-keys"><b>2024</b> Proyecto académico original<br><b>2026</b> Rediseño de producto</p>
+    </div>
+    <div class="cx-compare fade-up" style="--pos: 50%;" data-compare>
+      <div class="cx-compare-old">
+        <picture><source type="image/avif" srcset="../../../../assets/img/projects/coach/app/home-2024.avif"><img src="../../../../assets/img/projects/coach/app/home-2024.jpg" width="393" height="852" alt="Inicio de 2024: resumen de calorías, anillos semanales y listas de actividad y nutrición" loading="lazy" decoding="async"></picture>
+      </div>
+      <div class="cx-compare-new">
+        <picture><source type="image/avif" srcset="../../../../assets/img/projects/coach/app/today.avif"><img src="../../../../assets/img/projects/coach/app/today.jpg" width="402" height="874" alt="Pantalla Hoy de 2026: primero el próximo entreno, con el motivo por el que se ha elegido" loading="lazy" decoding="async"></picture>
+      </div>
+      <span class="cx-compare-tag cx-compare-tag--old" aria-hidden="true">2024</span>
+      <span class="cx-compare-tag cx-compare-tag--new" aria-hidden="true">2026</span>
+      <span class="cx-compare-handle" aria-hidden="true"></span>
+      <input class="cx-compare-range" type="range" min="0" max="100" value="50" aria-label="Comparar el inicio de 2024 y la pantalla Hoy de 2026">
+    </div>
+  </div>
+</section>
+
+<!-- 04 · Sistema de diseno en bento -->
+<section class="cx-sec" aria-labelledby="cx-system">
+  <div class="container">
+    <p class="cx-chap fade-up"><span>04</span>Sistema de diseño</p>
+    <div class="cx-head fade-up">
+      <h2 class="cx-h2" id="cx-system">Pensado para concentrarse.</h2>
+      <p class="cx-p">Una paleta oscura y contenida, con el amarillo reservado para acción, selección y progreso. La nutrición añade color solo donde separa métricas.</p>
+    </div>
+    <div class="cx-bento">
+      <div class="cx-tile cx-tile--palette fade-up">
+        <p class="cx-tile-k">Color</p>
+        <ul class="cx-swatches" aria-label="Paleta de color">
+          <li style="--c: #0A0A0B"><b>bg/base</b><span>#0A0A0B</span></li>
+          <li style="--c: #17171A"><b>bg/elevated</b><span>#17171A</span></li>
+          <li style="--c: #F5E14B" class="is-light"><b>accent</b><span>#F5E14B</span></li>
+          <li style="--c: #FF5C85" class="is-light"><b>energy</b><span>#FF5C85</span></li>
+          <li style="--c: #5AC8FA" class="is-light"><b>macro/protein</b><span>#5AC8FA</span></li>
+          <li style="--c: #FFB340" class="is-light"><b>macro/carbs</b><span>#FFB340</span></li>
+          <li style="--c: #BF5AF2" class="is-light"><b>macro/fat</b><span>#BF5AF2</span></li>
+        </ul>
+      </div>
+      <div class="cx-tile cx-tile--type fade-up">
+        <p class="cx-tile-k">Tipografía</p>
+        <p class="cx-tile-big" aria-hidden="true">Aa</p>
+        <p class="cx-tile-v">SF Pro · 18 estilos de texto</p>
+      </div>
+      <div class="cx-tile cx-tile--radius fade-up">
+        <p class="cx-tile-k">Radios</p>
+        <ul class="cx-radii" aria-hidden="true"><li style="--r: 12px"></li><li style="--r: 18px"></li><li style="--r: 22px"></li><li style="--r: 28px"></li><li style="--r: 999px"></li></ul>
+        <p class="cx-tile-v">12 · 18 · 22 · 28 · completo</p>
+      </div>
+      <div class="cx-tile cx-tile--num cx-tile--spacing fade-up">
+        <p class="cx-tile-k">Espaciado</p>
+        <p class="cx-tile-big">4–40</p>
+        <p class="cx-tile-v">pt, en 8 pasos</p>
+      </div>
+      <div class="cx-tile cx-tile--num cx-tile--lib fade-up">
+        <p class="cx-tile-k">Librería</p>
+        <p class="cx-tile-big">18</p>
+        <p class="cx-tile-v">componentes · 25 iconos</p>
+      </div>
+      <figure class="cx-tile cx-tile--crop fade-up">
+        <div class="cx-crop" style="--top: 785; --h: 60;"><picture><source type="image/avif" srcset="../../../../assets/img/projects/coach/app/workout-overview.avif"><img src="../../../../assets/img/projects/coach/app/workout-overview.jpg" width="402" height="874" alt="Botón principal: Start, 32 min" loading="lazy" decoding="async"></picture></div>
+        <figcaption>Botones</figcaption>
+      </figure>
+      <figure class="cx-tile cx-tile--crop fade-up">
+        <div class="cx-crop" style="--top: 444; --h: 118;"><picture><source type="image/avif" srcset="../../../../assets/img/projects/coach/app/today.avif"><img src="../../../../assets/img/projects/coach/app/today.jpg" width="402" height="874" alt="Racha semanal: cuatro días hechos y hoy en curso" loading="lazy" decoding="async"></picture></div>
+        <figcaption>Progreso</figcaption>
+      </figure>
+      <figure class="cx-tile cx-tile--crop fade-up">
+        <div class="cx-crop" style="--top: 780; --h: 60;"><picture><source type="image/avif" srcset="../../../../assets/img/projects/coach/app/progress.avif"><img src="../../../../assets/img/projects/coach/app/progress.jpg" width="402" height="874" alt="Barra inferior con Progress seleccionado" loading="lazy" decoding="async"></picture></div>
+        <figcaption>Navegación</figcaption>
+      </figure>
+      <figure class="cx-tile cx-tile--illus fade-up">
+        <div class="cx-illus"><picture><source type="image/avif" srcset="../../../../assets/img/projects/coach/app/shoulder-press.avif"><img src="../../../../assets/img/projects/coach/app/shoulder-press.jpg" width="600" height="800" alt="Ilustración del ejercicio: press de hombro con los músculos implicados en amarillo" loading="lazy" decoding="async"></picture></div>
+        <figcaption>Ilustración de ejercicio</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- 05 · Que testearia despues -->
+<section class="cx-sec" aria-labelledby="cx-next">
+  <div class="container cx-next">
+    <div class="cx-text fade-up">
+      <p class="cx-chap"><span>05</span>Lo siguiente</p>
+      <h2 class="cx-h2" id="cx-next">Qué testearía ahora.</h2>
+      <p class="cx-p">El rediseño de 2026 todavía no se ha probado con usuarios. Los cambios en el registro de comidas salen del test de usabilidad de 2024; el resto, de la investigación original y de decisiones mías. Esto es lo primero que pondría delante de la gente.</p>
+    </div>
+    <ol class="cx-tests fade-up">
+      <li><span class="cx-qnum" aria-hidden="true">01</span><p>¿La línea del motivo en Hoy hace que un plan automático dé confianza, o la gente sigue queriendo elegir la sesión?</p></li>
+      <li><span class="cx-qnum" aria-hidden="true">02</span><p>¿Son 20, 32 y 45 minutos las duraciones correctas, o debería poner cada uno la suya?</p></li>
+      <li><span class="cx-qnum" aria-hidden="true">03</span><p>¿Cuánto se tarda en registrar una cena en 2026 frente al flujo de 2024?</p></li>
+    </ol>
+  </div>
+</section>
+
+
+<section class="next-project-block">
+  <a href="galeria.html" class="next-project-link">
+    <p class="next-project-eyebrow">Siguiente proyecto</p>
+    <div class="next-project-row">
+      <h2 class="next-project-title"><span class="hl">Playground</span> <span class="arrow">→</span></h2>
+      <div class="next-project-preview">
+        <picture><source srcset="../../../../assets/img/projects/galeria/galeriahero.webp" type="image/webp"><img src="../../../../assets/img/projects/galeria/galeriahero.jpg" width="1536" height="892" alt="Vista previa de Playground" loading="lazy" decoding="async"></picture>
+      </div>
+    </div>
+    <div class="next-project-bottom">
+      <span>Carteles · Packaging · Social · 2023 — 2025</span>
+      <span>Ver proyecto →</span>
+    </div>
+  </a>
+</section>
+
+<section class="case-cta">
+  <div class="container">
+    <div class="case-cta-row">
+      <h2 class="case-cta-title">¿Un proyecto parecido?<br>Hablemos.</h2>
+      <a href="../#contact" class="case-cta-btn">Contacto →</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <p class="footer-copy">© <span id="copy-year">2026</span> Pablo Meyer</p>
+    <a href="../" class="footer-logo" aria-label="Pablo Meyer — Inicio">
+      <img src="../../../../assets/icons/logo-marca.svg" alt="Pablo Meyer" class="footer-logo-img" width="32" height="32">
+    </a>
+    <div class="footer-links">
+      <a href="https://www.linkedin.com/in/pablo-antonio-meyer-garci/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="mailto:pablo.meyer00@gmail.com">Email</a>
+    </div>
+  </div>
+</footer>
+
+<script src="../../assets/js/nav.js"></script>
+<script src="../../assets/js/case.js"></script>
+<script src="../../projects/coach.js"></script>
+
+</body>
+</html>

@@ -1,45 +1,25 @@
 <!DOCTYPE html>
-<html lang="es"><head>
+<html lang="es">
+<head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Pablo Meyer — Diseñador gráfico y UX/UI</title>
-<meta name="description" content="Pablo Meyer, diseñador gráfico y UX/UI en Madrid, también disponible en remoto. Branding, packaging, apps y campañas. Portfolio y proyectos.">
-<meta name="author" content="Pablo Meyer">
-<meta name="robots" content="index, follow, max-image-preview:large">
-
-<!-- Canonical -->
+<title>Pablo Meyer — Diseñador gráfico y de marca</title>
+<meta name="description" content="Pablo Meyer, diseñador gráfico y de marca en Madrid, también en remoto. Identidades, packaging, carteles e impresión.">
 <link rel="canonical" href="https://pablomeyer.es/es/">
 <link rel="alternate" hreflang="en" href="https://pablomeyer.es/">
 <link rel="alternate" hreflang="es" href="https://pablomeyer.es/es/">
 <link rel="alternate" hreflang="x-default" href="https://pablomeyer.es/">
-
-<!-- Open Graph -->
 <meta property="og:type" content="website">
-<meta property="og:title" content="Pablo Meyer — Diseñador gráfico y UX/UI">
-<meta property="og:description" content="Diseñador gráfico y UX/UI en Madrid. Branding, packaging, apps y campañas, desde el primer boceto hasta los archivos que van a imprenta.">
+<meta property="og:site_name" content="Pablo Meyer">
+<meta property="og:title" content="Pablo Meyer — Diseñador gráfico y de marca">
+<meta property="og:description" content="Pablo Meyer, diseñador gráfico y de marca en Madrid, también en remoto. Identidades, packaging, carteles e impresión.">
+<meta property="og:url" content="https://pablomeyer.es/es/">
 <meta property="og:image" content="https://pablomeyer.es/assets/img/og-cover.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Pablo Meyer, diseñador gráfico y UX/UI: el rótulo de la tienda IKI ZenElegance">
-<meta property="og:url" content="https://pablomeyer.es/es/">
 <meta property="og:locale" content="es_ES">
 <meta property="og:locale:alternate" content="en_US">
-<meta property="og:site_name" content="Pablo Meyer">
-
-<!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Pablo Meyer — Diseñador gráfico y UX/UI">
-<meta name="twitter:description" content="Diseñador gráfico y UX/UI. Branding, packaging, apps y campañas.">
-<meta name="twitter:image" content="https://pablomeyer.es/assets/img/og-cover.jpg">
-
-<!-- Favicons -->
-<link rel="icon" type="image/svg+xml" href="../favicon.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
-<link rel="icon" type="image/png" sizes="192x192" href="../icon-192.png">
-<link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
-<meta name="theme-color" content="#F5D000">
-
-<!-- Schema.org · Person + WebSite -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -48,23 +28,13 @@
       "@type": "Person",
       "@id": "https://pablomeyer.es/#pablo",
       "name": "Pablo Meyer",
-      "givenName": "Pablo",
-      "familyName": "Meyer",
-      "jobTitle": "Diseñador gráfico y UX/UI",
-      "url": "https://pablomeyer.es/",
+      "jobTitle": "Diseñador gráfico y de marca",
+      "url": "https://pablomeyer.es/es/",
       "image": "https://pablomeyer.es/assets/img/PabloMeyer-1200.jpg",
       "email": "mailto:pablo.meyer00@gmail.com",
-      "telephone": "+34640096537",
-      "knowsLanguage": ["es", "de", "en"],
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Madrid",
-        "addressCountry": "ES"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/in/pablo-antonio-meyer-garci/"
-      ],
-      "knowsAbout": ["Identidad de marca", "Diseño gráfico", "UX/UI", "Diseño digital", "Packaging", "Marketing digital"]
+      "knowsLanguage": ["es", "en", "de"],
+      "address": { "@type": "PostalAddress", "addressLocality": "Madrid", "addressCountry": "ES" },
+      "sameAs": ["https://www.linkedin.com/in/pablo-antonio-meyer-garci/"]
     },
     {
       "@type": "WebSite",
@@ -77,350 +47,224 @@
   ]
 }
 </script>
-
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0B0B0B">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-<link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/css/base.css">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&display=swap">
-<link rel="stylesheet" href="../assets/css/home.css">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800;900&family=Caveat:wght@700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="../assets/img/projects/iki/cover-iki.webp" type="image/webp">
+<script>
+  /* First visit only: play the curtain. Never on return, never with reduced motion. */
+  (function () {
+    var d = document.documentElement, seen = false;
+    try { seen = sessionStorage.getItem('pm-intro') === '1'; sessionStorage.setItem('pm-intro', '1'); } catch (e) {}
+    if (!seen && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      d.classList.add('intro');
+      setTimeout(function () { d.classList.remove('intro'); }, 2600); /* safety if scripts fail */
+    }
+  })();
+</script>
+<link rel="stylesheet" href="../site.css">
 </head>
 <body>
-<noscript><style>.fade-up{opacity:1!important;transform:none!important}</style></noscript>
-<a href="#main" class="skip-link">Saltar al contenido</a>
+<div class="curtain" aria-hidden="true"><img src="../assets/icons/logo-marca.svg" alt="" width="58" height="58"></div>
+<a href="#main" class="skip">Ir al contenido</a>
 
-<nav class="nav-hero" aria-label="Principal">
-<div class="nav-bar">
-<ul class="nav-links">
-<li class="nav-indicator" aria-hidden="true"></li>
-<li><a href="#work">Proyectos</a></li>
-<li><a href="#about">Sobre mí</a></li>
-<li><a href="#experience">Experiencia</a></li>
-</ul>
-<a href="#hero" class="nav-logo" aria-label="Pablo Meyer — Inicio">
-<img src="../assets/icons/logo-marca.svg" alt="" class="nav-logo-mark" width="58" height="58">
-</a>
-<div class="nav-end">
-<div class="nav-lang" role="group" aria-label="Idioma">
-<a href="../" hreflang="en" lang="en" title="English" data-lang-switch>EN</a><span class="nav-lang-sep" aria-hidden="true">/</span><a href="./" hreflang="es" lang="es" title="Español" aria-current="true" data-lang-switch>ES</a>
+<header class="hd">
+  <div class="hd-blend">
+    <nav aria-label="Principal"><ul>
+      <li><a href="#work">Proyectos</a></li>
+      <li><a href="#playground">Playground</a></li>
+      <li><a href="#about">Sobre mí</a></li>
+    </ul></nav>
+  </div>
+  <div class="hd-end">
+    <div class="lang" role="group" aria-label="Idioma"><a href="../" hreflang="en" lang="en">EN</a> / <a href="./" hreflang="es" aria-current="true">ES</a></div>
+    <a href="#contact" class="talk">Hablemos</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+  </div>
+</header>
+<a href="#top" class="hd-logo" aria-label="Pablo Meyer, inicio"><img src="../assets/icons/logo-marca.svg" alt="" width="40" height="40"></a>
+<div class="menu" id="menu" aria-label="Menú">
+  <ul>
+    <li><a href="#work">Proyectos</a></li>
+    <li><a href="#playground">Playground</a></li>
+    <li><a href="#about">Sobre mí</a></li>
+    <li><a href="#contact">Contacto</a></li>
+  </ul>
+  <p>Diseñador gráfico y de marca · Madrid / remoto · pablo.meyer00@gmail.com</p>
 </div>
-<a href="#contact" class="nav-cta">Hablemos</a>
-</div>
-<button type="button" class="nav-burger" id="nav-burger" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menú">
-<span></span><span></span>
-</button>
-</div>
-<div class="mobile-menu" id="mobile-menu">
-<a href="#work">Proyectos</a>
-<a href="#about">Sobre mí</a>
-<a href="#experience">Experiencia</a>
-<a href="#contact">Contacto</a>
-<div class="nav-lang" role="group" aria-label="Idioma">
-<a href="../" hreflang="en" lang="en" title="English" data-lang-switch>EN</a><span class="nav-lang-sep" aria-hidden="true">/</span><a href="./" hreflang="es" lang="es" title="Español" aria-current="true" data-lang-switch>ES</a>
-</div>
-</div>
-</nav>
 
 <main id="main">
-<section id="hero">
+  <section class="hero" id="top" data-tone="dark" aria-label="Presentación">
+    <div class="hero-img" data-show>
+      <figure class="slide is-on" data-title="IKI · ZenElegance" data-href="iki.html" data-note="el que más he disfrutado" style="--pos:50% 40%"><picture><source srcset="../assets/img/projects/iki/cover-iki.webp" type="image/webp"><img src="../assets/img/projects/iki/cover-iki.jpg" alt="IKI · ZenElegance, el rótulo de la marca en una fachada oscura" width="1536" height="891" fetchpriority="high"></picture></figure>
+      <figure class="slide" data-title="Zone Coffee Shot" data-href="zone.html" style="--pos:50% 58%"><img data-srcset="../assets/img/projects/zone/fridge-700.webp 700w, ../assets/img/projects/zone/fridge-1122.webp 1122w" sizes="100vw" data-src="../assets/img/projects/zone/fridge-1122.webp" alt="Latas Zone 1, 2 y 5 en la balda de una nevera" width="1122" height="1402" decoding="async"></figure>
+      <figure class="slide" data-title="Playground" data-href="playground.html"><img data-src="../assets/img/projects/galeria/galeriahero.webp" alt="Carteles del playground en una pared oscura" width="1536" height="892" decoding="async"></figure>
+      <figure class="slide" data-title="Coach App" data-href="coach.html"><picture><source type="image/avif" data-srcset="../assets/img/projects/coach/mockups/five-dark-system.avif"><img data-src="../assets/img/projects/coach/mockups/five-dark-system.jpg" alt="Cinco pantallas de Coach sobre peanas oscuras" width="1672" height="940" decoding="async"></picture></figure>
+    </div>
+    <div class="hero-mid">
+      <h1 class="hero-name"><span class="hn">Pablo</span> <span class="hn">Meyer</span></h1>
+    </div>
+    <div class="hero-top">
+      <p class="hero-lede"><span class="marker">Diseñador gráfico y de marca.</span> Identidades, packaging, carteles e impresión, casi todo hecho in-house para empresas como Porcelanosa Grupo. Vivo en Madrid y trabajo en remoto.</p>
+      <ul class="hero-disc" aria-label="Disciplinas">
+        <li>Identidad de marca</li><li>Packaging</li><li>Carteles</li><li>Editorial</li><li>Madrid · Remoto</li>
+      </ul>
+    </div>
+    <div class="hero-cap">
+      <span class="hand" aria-hidden="true">el que más he disfrutado</span>
+      <a href="iki.html"><span class="dim">En pantalla:</span> <b>IKI · ZenElegance</b> <span class="arr">→</span></a>
+    </div>
+    <div class="hero-ctrl" role="group" aria-label="Proyectos destacados">
+      <button type="button" data-go="0" aria-label="Ver IKI">01</button><button type="button" data-go="1" aria-label="Ver Zone Coffee Shot">02</button><button type="button" data-go="2" aria-label="Ver el playground">03</button><button type="button" data-go="3" aria-label="Ver Coach App">04</button>
+      <span class="bar" aria-hidden="true"><i></i></span><button type="button" class="pause" aria-pressed="false">Pausa</button>
+    </div>
+    
+  </section>
 
-<div class="container">
-<div class="hero-stage">
-<h1 class="hero-title display fade-up"><span>Pablo</span> <span class="outline">Meyer</span></h1>
-<div class="hero-aside">
-<p class="hero-desc fade-up"><strong>Hola, soy Pablo, diseñador gráfico y UX/UI.</strong> Packaging, campañas, identidades y pantallas de app, casi todo hecho en plantilla para empresas como Porcelanosa Grupo.</p>
-<div class="hero-buttons fade-up">
-<a href="#work" class="btn-primary">Ver proyectos →</a>
-<a href="../assets/downloads/CV-PabloMeyer-ES.pdf" download="CV-PabloMeyer-ES.pdf" class="btn-secondary">Descargar CV <span class="btn-note">(PDF)</span></a>
-</div>
-</div>
-</div>
+  <section class="statement" aria-label="Lo que hago">
+    <p class="fill">Me gustan las marcas que se pueden tocar: una caja, una lata, un cartel, un anuncio que ves un segundo. Las diseño desde el primer boceto hasta el archivo que va a imprenta.</p>
+    <div class="sub"><p>Casi todo lo que he hecho ha sido in-house: packaging, material comercial y creatividades de campaña, casi siempre con la fecha de entrega encima. Ahí aprendí a preguntar para qué sirve una pieza antes de decidir cómo tiene que ser.</p></div>
+  </section>
 
-<ul class="factbar fade-up" aria-label="Disponibilidad, ubicación, idiomas y disciplinas">
-<li class="fact"><span class="dot" aria-hidden="true"></span>Disponible</li>
-<li class="fact">Madrid · En remoto</li>
-<li class="fact"><abbr title="Español, alemán e inglés">ES · DE · EN</abbr></li>
-<li class="fact">Identidad de marca · Digital · UX/UI</li>
-</ul>
-</div>
-</section>
+  <section class="work" id="work" aria-labelledby="work-h">
+    <div class="head"><h2 class="sec-h" id="work-h">Proyectos</h2></div>
+    <ol class="cards">
+      <li class="card dark" data-tone="dark" style="--i:0"><a href="iki.html">
+        <div class="c-info">
+          <div class="c-top"><span>01</span><span>2025</span></div>
+          <div>
+            <h3 class="c-title">IKI ·<br>ZenElegance</h3>
+            <p class="c-line">Una marca de ropa inventada desde cero: logo, packaging, carteles y web, todo con las mismas reglas.</p>
+            <span class="hand c-note" aria-hidden="true">el que más he disfrutado</span>
+          </div>
+          <span class="c-go"><span class="marker">Ver caso</span> <span class="arr">→</span></span>
+        </div>
+        <div class="c-img"><img src="../assets/img/projects/iki/ad-cap-1800.webp" alt="Modelo con la gorra IKI gris carbón y una sudadera azul pizarra" width="1513" height="1040" loading="lazy"></div>
+      </a></li>
+      <li class="card light" data-tone="light" style="--i:1"><a href="zone.html">
+        <div class="c-info">
+          <div class="c-top"><span>02</span><span>2026</span></div>
+          <div>
+            <h3 class="c-title">Zone Coffee Shot</h3>
+            <p class="c-line">Una marca de cold brew para runners: una lata pequeña por zona de pulsaciones, con la etiqueta lista para imprimir.</p>
+            <span class="hand c-note" aria-hidden="true">quería que se pudiera imprimir de verdad</span>
+          </div>
+          <span class="c-go"><span class="marker">Ver caso</span> <span class="arr">→</span></span>
+        </div>
+        <div class="c-img"><img src="../assets/img/projects/zone/runner-1122.webp" alt="Un corredor bebiendo una lata Zone 2 en plena carrera" width="1122" height="1402" loading="lazy"></div>
+      </a></li>
+      <li class="card dark" data-tone="dark" style="--i:2"><a href="educa.html">
+        <div class="c-info">
+          <div class="c-top"><span>03</span><span>2024 — 25</span></div>
+          <div>
+            <h3 class="c-title">Educa Projects</h3>
+            <p class="c-line">Un año como diseñador in-house de un centro de formación: la implantación de la marca, creatividades de campaña y dosieres impresos de los cursos.</p>
+            <span class="hand c-note" aria-hidden="true">un año entero así, y lo volvería a hacer</span>
+          </div>
+          <span class="c-go"><span class="marker">Ver caso</span> <span class="arr">→</span></span>
+        </div>
+        <div class="c-img"><img src="../assets/img/projects/educa/cover-1600.webp" alt="Dosier de un curso de Educa Projects, una doble página y un post de Instagram" width="1600" height="800" loading="lazy"></div>
+      </a></li>
+      <li class="card light" data-tone="light" style="--i:3"><a href="coach.html">
+        <div class="c-info">
+          <div class="c-top"><span>04 · Proyecto personal</span><span>2026</span></div>
+          <div>
+            <h3 class="c-title">Coach App</h3>
+            <p class="c-line">Rediseño de una app de fitness adaptativa para entrenamiento, nutrición y progreso.</p>
+            <span class="hand c-note" aria-hidden="true">me falta probarla con gente real. Está en mi lista</span>
+          </div>
+          <span class="c-go"><span class="marker">Ver caso</span> <span class="arr">→</span></span>
+        </div>
+        <div class="c-img"><picture><source type="image/avif" srcset="../assets/img/projects/coach/mockups/trio-dark-workout.avif"><img src="../assets/img/projects/coach/mockups/trio-dark-workout.jpg" alt="Coach: Hoy, una serie en curso y el temporizador de descanso" width="1672" height="940" loading="lazy"></picture></div>
+      </a></li>
+    </ol>
+  </section>
 
-<section id="work">
-<div class="container">
-<div class="section-head work-head">
-<h2 class="section-title fade-up">Proyectos.</h2>
-<p class="work-count fade-up">4 casos de estudio · Playground</p>
-</div>
+  <section class="pg" id="playground" data-tone="dark" aria-labelledby="pg-h">
+    <div class="head"><h2 class="sec-h" id="pg-h">Playground</h2><p>Carteles, packaging y experimentos editoriales, 2023 — 2025. <a href="playground.html">Ver todo →</a></p></div>
+    <div class="pg-stage">
+      <div class="pg-title" aria-hidden="true"><div><h2>Playground</h2><p>Carteles, packaging y experimentos editoriales, 2023 — 2025. <a href="playground.html" tabindex="-1">Ver todo →</a></p></div></div>
+      <div class="pg-float">
+        <figure class="pg-item" style="--x:5%;--w:19vw" data-off="0"><a href="playground.html#palo-in-the-street"><img src="../assets/img/projects/galeria/PaloMarketFest-mupi.webp" alt="Cartel de Palo Market Fest en una valla de la calle" width="1122" height="1402" loading="lazy"><figcaption><b>Palo Market Fest</b><span>Cartel</span></figcaption></a></figure>
+        <figure class="pg-item" style="--x:71%;--w:18vw" data-off=".22"><a href="playground.html#fastfood"><img src="../assets/img/projects/galeria/fastfood.webp" alt="Cartel Fast Food U.S.A.: un neón sobre una hamburguesa y la bandera de barras y estrellas" width="1080" height="1350" loading="lazy"><figcaption><b>Fast Food U.S.A.</b><span>Cartel</span></figcaption></a></figure>
+        <figure class="pg-item" style="--x:36%;--w:27vw" data-off=".6"><a href="playground.html#mente-de-apple-printed"><img src="../assets/img/projects/galeria/Stevebook-print.webp" alt="El libro de Steve Jobs impreso, abierto por la doble página del Macintosh" width="1448" height="1086" loading="lazy"><figcaption><b>Libro de Steve Jobs</b><span>Editorial</span></figcaption></a></figure>
+        <figure class="pg-item" style="--x:8%;--w:17vw" data-off="1.05"><a href="playground.html#utopick-originals"><img src="../assets/img/projects/galeria/Utopic%20cartel.webp" alt="Cartel de Utopick Originals con una ilustración de cacao en papel recortado" width="1080" height="1350" loading="lazy"><figcaption><b>Utopick Originals</b><span>Cartel</span></figcaption></a></figure>
+        <figure class="pg-item" style="--x:58%;--w:25vw" data-off="1.3"><a href="playground.html#utopick-caramel"><img src="../assets/img/projects/galeria/Utopick-mockup.webp" alt="Tableta Utopick Caramel, por delante, de lado y por detrás" width="1536" height="1024" loading="lazy"><figcaption><b>Utopick Caramel</b><span>Packaging</span></figcaption></a></figure>
+      </div>
+    </div>
+  </section>
 
-<ol class="cases">
-<li class="case fade-up" id="educa">
-<div class="case-media">
-<picture>
-<source srcset="../assets/img/projects/educa/cover-educa.webp" type="image/webp">
-<img src="../assets/img/projects/educa/cover-educa.jpg" alt="Educa Projects — dosier de curso, una de sus dobles páginas y un post de Instagram" width="1920" height="1200" loading="lazy" decoding="async">
-</picture>
-</div>
-<div class="case-info">
-<span class="case-index">01</span>
-<h3 class="case-name"><a href="projects/educa.html" class="case-link">Educa Projects</a></h3>
-<p class="hand case-note" aria-hidden="true">un año entero con esto, y lo repetiría</p>
-<p class="case-summary">Un año como diseñador in-house de un centro de formación profesional: el despliegue de la marca, creatividades para Meta Ads y dosieres de curso impresos.</p>
-<dl class="case-facts">
-<div><dt>Rol</dt><dd>Diseñador in-house</dd></div>
-<div><dt>Año</dt><dd>2024 — 2025</dd></div>
-<div><dt>Tipo</dt><dd>Trabajo in-house</dd></div>
-</dl>
-<div class="case-foot">
-<div class="case-tags"><span class="tag">Despliegue de marca</span><span class="tag">Campañas</span><span class="tag">Impresión</span></div>
-<span class="project-cta" aria-hidden="true">Ver proyecto <span class="project-arrow">→</span></span>
-</div>
-</div>
-</li>
+  <section class="about" id="about" aria-labelledby="about-h">
+    <div class="head"><h2 class="sec-h" id="about-h">Sobre mí</h2></div>
+    <div class="about-grid">
+      <figure class="portrait">
+        <picture><source type="image/avif" srcset="../assets/img/PabloMeyer-800.avif 800w, ../assets/img/PabloMeyer-1200.avif 1200w" sizes="(max-width: 760px) 92vw, 40vw"><img src="../assets/img/PabloMeyer-800.jpg" alt="Retrato de Pablo Meyer" width="800" height="1000" loading="lazy"></picture>
+        <span class="hand" aria-hidden="true">el único reloj que me puedo permitir (por ahora)</span>
+      </figure>
+      <div class="about-body">
+        <p class="about-lede">Hola, soy Pablo, diseñador gráfico en Madrid. Llevo unos años trabajando in-house, así que estoy acostumbrado a briefings que cambian, plazos ajustados y archivos que tienen que salir bien de imprenta a la primera.</p>
+        <div class="tl-wrap">
+          <div class="tl-head"><h3>Trabajo y estudios, 2020 — 2026</h3><span class="tl-key"><i class="k-work"></i>Proyectos <i class="k-study"></i>Estudios</span></div>
+          <div class="tl-years" aria-hidden="true"><span></span><span>2020</span><span>2021</span><span>2022</span><span>2023</span><span>2024</span><span>2025</span><span>2026</span></div>
+          <ol class="tl"><li class="tl-row work"><div class="tl-lbl"><b>Xtone · Porcelanosa Grupo</b><span>Diseñador gráfico y digital. Packaging, merchandising y creatividades de campaña.</span></div><div class="tl-bar" style="--g:7 / 9;--c:6 / 8"><span>2025 — 26</span></div></li><li class="tl-row work"><div class="tl-lbl"><b>Montosa</b><span>Diseñador gráfico. Packaging, carteles, material corporativo y presentaciones comerciales.</span></div><div class="tl-bar" style="--g:7 / 8;--c:6 / 7"><span>2025</span></div></li><li class="tl-row work"><div class="tl-lbl"><b>Educa Projects</b><span>Diseñador gráfico. Implantación de identidad, creatividades de campaña y maquetación editorial.</span></div><div class="tl-bar" style="--g:6 / 8;--c:5 / 7"><span>2024 — 25</span></div></li><li class="tl-row study"><div class="tl-lbl"><b>Máster en Marketing Digital</b><span>CEI Escuela de Diseño y Marketing</span></div><div class="tl-bar" style="--g:7 / 9;--c:6 / 8"><span>2025 — 26</span></div></li><li class="tl-row study"><div class="tl-lbl"><b>Máster Profesional en Diseño Gráfico</b><span>UDIMA y CEI</span></div><div class="tl-bar" style="--g:6 / 7;--c:5 / 6"><span>2024</span></div></li><li class="tl-row study"><div class="tl-lbl"><b>Diploma Superior en Diseño Digital</b><span>CEI Escuela de Diseño y Marketing</span></div><div class="tl-bar" style="--g:4 / 7;--c:3 / 6"><span>2022 — 24</span></div></li><li class="tl-row study"><div class="tl-lbl"><b>Técnico Superior en Animaciones 3D, Juegos y Entornos Interactivos</b><span>ISEP CEU</span></div><div class="tl-bar" style="--g:2 / 5;--c:1 / 4"><span>2020 — 22</span></div></li></ol>
+        </div>
+        <div class="kit">
+          <section><h3>Idiomas</h3><ul class="kit-lang">
+            <li><b>Español</b><i class="lvl" aria-hidden="true"><span class="on"></span><span class="on"></span><span class="on"></span></i><em>Nativo</em></li>
+            <li><b>Inglés</b><i class="lvl" aria-hidden="true"><span class="on"></span><span class="on"></span><span></span></i><em>Profesional</em></li>
+            <li><b>Alemán</b><i class="lvl" aria-hidden="true"><span class="on"></span><span></span><span></span></i><em>Intermedio</em></li>
+          </ul></section>
+          <section><h3>Herramientas</h3><ul class="kit-list">
+            <li>Illustrator</li><li>InDesign</li><li>Photoshop</li><li>Figma</li><li>After Effects</li><li>Premiere Pro</li>
+          </ul></section>
+          <section><h3>Fuera del trabajo</h3><ul class="kit-list">
+            <li>Correr</li><li>F1 los domingos</li><li>Relojes mecánicos</li><li>Maquetas de Lego y Gundam</li>
+          </ul><p class="hand">cuenta como investigación de diseño, ¿no?</p></section>
+        </div>
+        <a class="cv-btn" href="../assets/downloads/CV-PabloMeyer-ES.pdf" download="CV-PabloMeyer-ES.pdf">Descarga el CV completo <span>PDF ↓</span></a>
+      </div>
+    </div>
+  </section>
 
-<li class="case fade-up" id="iki">
-<div class="case-media">
-<picture>
-<source srcset="../assets/img/projects/iki/cover-iki.webp" type="image/webp">
-<img src="../assets/img/projects/iki/cover-iki.jpg" alt="IKI · ZenElegance — rótulo de la marca" width="1536" height="891" loading="lazy" decoding="async">
-</picture>
-</div>
-<div class="case-info">
-<span class="case-index">02</span>
-<h3 class="case-name"><a href="projects/iki.html" class="case-link">IKI · ZenElegance</a></h3>
-<p class="hand case-note" aria-hidden="true">el que más disfruté</p>
-<p class="case-summary">Una marca de moda inventada desde cero: logo, packaging, cartelería y web, todo con las mismas reglas.</p>
-<dl class="case-facts">
-<div><dt>Rol</dt><dd>Diseñador de marca</dd></div>
-<div><dt>Año</dt><dd>2025</dd></div>
-<div><dt>Tipo</dt><dd>Marca conceptual</dd></div>
-</dl>
-<div class="case-foot">
-<div class="case-tags"><span class="tag">Identidad de marca</span><span class="tag">Packaging</span><span class="tag">Dirección de arte</span></div>
-<span class="project-cta" aria-hidden="true">Ver proyecto <span class="project-arrow">→</span></span>
-</div>
-</div>
-</li>
-
-<li class="case fade-up" id="zone">
-<div class="case-media">
-<picture>
-<source srcset="../assets/img/projects/zone/lineup-1491.webp" type="image/webp">
-<img src="../assets/img/projects/zone/lineup.jpg" alt="Zone Coffee Shot — la lata vista desde todos los lados" width="1491" height="1055" loading="lazy" decoding="async">
-</picture>
-</div>
-<div class="case-info">
-<span class="case-index">03</span>
-<h3 class="case-name"><a href="projects/zone.html" class="case-link">Zone Coffee Shot</a></h3>
-<p class="hand case-note" aria-hidden="true">quería que se pudiera imprimir de verdad</p>
-<p class="case-summary">Una marca de cold brew para corredores: una lata pequeña por cada zona de pulsaciones, con la etiqueta lista para imprimir.</p>
-<dl class="case-facts">
-<div><dt>Rol</dt><dd>Diseñador de marca y packaging</dd></div>
-<div><dt>Año</dt><dd>2026</dd></div>
-<div><dt>Tipo</dt><dd>Proyecto personal</dd></div>
-</dl>
-<div class="case-foot">
-<div class="case-tags"><span class="tag">Branding</span><span class="tag">Packaging</span><span class="tag">Campaña</span></div>
-<span class="project-cta" aria-hidden="true">Ver proyecto <span class="project-arrow">→</span></span>
-</div>
-</div>
-</li>
-
-<li class="case fade-up" id="coach">
-<div class="case-media">
-<picture>
-<source srcset="../assets/img/projects/coach/mockups/trio-dark-workout.avif" type="image/avif">
-<img src="../assets/img/projects/coach/mockups/trio-dark-workout.jpg" alt="Coach — pantallas de Hoy, entreno en curso y descanso" width="1672" height="940" loading="lazy" decoding="async">
-</picture>
-</div>
-<div class="case-info">
-<span class="case-index">04</span>
-<h3 class="case-name"><a href="projects/coach.html" class="case-link">Coach App</a></h3>
-<p class="hand case-note" aria-hidden="true">me falta probarla con gente de verdad. La tengo apuntada</p>
-<p class="case-summary">Rediseño de Coach, una app de fitness adaptativa centrada en entrenamiento, nutrición y progreso.</p>
-<dl class="case-facts">
-<div><dt>Rol</dt><dd>Diseño de producto, en solitario</dd></div>
-<div><dt>Año</dt><dd>2026</dd></div>
-<div><dt>Tipo</dt><dd>Rediseño de producto</dd></div>
-</dl>
-<div class="case-foot">
-<div class="case-tags"><span class="tag">Diseño de producto</span><span class="tag">UX/UI</span><span class="tag">App móvil</span></div>
-<span class="project-cta" aria-hidden="true">Ver proyecto <span class="project-arrow">→</span></span>
-</div>
-</div>
-</li>
-</ol>
-
-<div class="work-more" id="playground">
-<a href="projects/galeria.html" class="work-more-link fade-up">
-<span class="work-more-label">Playground</span>
-<span>
-<span class="work-more-title">Carteles, packaging y experimentación visual</span>
-<span class="work-more-desc">Piezas sueltas, experimentos y trabajo personal, 2023&nbsp;—&nbsp;2025.</span>
-</span>
-<span class="project-cta">Explorar Playground <span class="project-arrow">→</span></span>
-</a>
-
-<ul class="pg-grid fade-up" aria-label="Muestra de Playground">
-<li class="pg-item"><a href="projects/galeria.html" class="pg-shot" style="--w:118%; --cy:47%">
-<img src="../assets/img/projects/galeria/PaloMarketFest-mupi.webp" alt="Cartel de Palo Market Fest en un mupi de calle: food trucks, vinilos y tipografía blanca sobre naranja" width="1122" height="1402" loading="lazy" decoding="async">
-<span class="tag" aria-hidden="true">Cartel</span>
-</a></li>
-<li class="pg-item pg-item--wide"><a href="projects/galeria.html" class="pg-shot" style="--w:112%">
-<img src="../assets/img/projects/galeria/Stevebook-print.webp" alt="El libro de Steve Jobs impreso, abierto por la doble página del Macintosh: «Think Different.» junto a un collage retro" width="1448" height="1086" loading="lazy" decoding="async">
-<span class="tag" aria-hidden="true">Editorial</span>
-</a></li>
-<li class="pg-item"><a href="projects/galeria.html" class="pg-shot" style="--w:230%; --cx:26.4%; --cy:50%">
-<img src="../assets/img/projects/galeria/Utopick-mockup.webp" alt="Tableta de chocolate Utopick Caramel: frontal, lateral y trasera con la tabla nutricional, entre trozos de chocolate y caramelo" width="1536" height="1024" loading="lazy" decoding="async">
-<span class="tag" aria-hidden="true">Packaging</span>
-</a></li>
-</ul>
-</div>
-</div>
-</section>
-
-<section id="about">
-<div class="container">
-<div class="section-head">
-<h2 class="section-title fade-up">Sobre mí.</h2>
-</div>
-<div class="about-main fade-up">
-<div class="about-portrait">
-<div class="watch-note hand" aria-hidden="true"><svg viewBox="0 0 70 40"><path d="M66 10 C 45 4, 22 12, 8 30" fill="none" stroke="#F5D000" stroke-width="3" stroke-linecap="round"/><path d="M4 22 L8 32 L18 28" fill="none" stroke="#F5D000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><span>el único reloj que me puedo permitir (de momento)</span></div>
-<picture>
-<source srcset="../assets/img/PabloMeyer-800.avif 800w, ../assets/img/PabloMeyer-1200.avif 1200w" sizes="(max-width: 900px) min(420px, 100vw), 443px" type="image/avif">
-<img src="../assets/img/PabloMeyer-800.jpg" srcset="../assets/img/PabloMeyer-800.jpg 800w, ../assets/img/PabloMeyer-1200.jpg 1200w" sizes="(max-width: 900px) min(420px, 100vw), 443px" alt="Retrato de Pablo Meyer" width="800" height="1000" loading="lazy" decoding="async">
-</picture>
-</div>
-<div class="about-body">
-<p>Trabajo tanto en marca como en producto: del packaging y los archivos de imprenta a los flujos de usuario y las pantallas en Figma. Me gustan los proyectos en los que las dos cosas tienen que encajar.</p>
-<p>Hasta ahora, casi todo mi trabajo ha sido en plantilla: packaging, presentaciones comerciales, campañas de Meta Ads y montajes de vídeo, normalmente con la fecha de entrega encima. Eso me enseñó a preguntarme para qué sirve una pieza antes de decidir cómo se ve.</p>
-<div class="about-buttons">
-<a href="https://www.linkedin.com/in/pablo-antonio-meyer-garci/" target="_blank" rel="noopener noreferrer" class="btn-secondary">LinkedIn</a>
-</div>
-</div>
-
-<div class="cv-foot fade-up">
-<div class="cv-edu-col">
-<h3>Formación</h3>
-<ul class="cv-edu"><li><strong>Máster en Marketing Digital</strong><span>CEI Escuela de Diseño y Marketing · Oct 2025 — Oct 2026</span></li><li><strong>Máster Profesional de Diseño Gráfico</strong><span>UDIMA y CEI · 2024</span></li><li><strong>Título Superior en Diseño Digital</strong><span>CEI Escuela de Diseño y Marketing · Oct 2022 — Nov 2024</span></li><li><strong>Técnico Superior en Animaciones 3D, Juegos y Entornos Interactivos</strong><span>ISEP CEU · Sep 2020 — Jun 2022</span></li></ul>
-<div class="cv-hobbies">
-<h3>Cuando no estoy diseñando</h3>
-<ul class="cv-langs cv-off"><li>Explorar Pinterest</li><li>Montar Lego y maquetas Gundam<span class="hand li-note" aria-hidden="true">esto cuenta como investigación de diseño, ¿no?</span></li><li>Ver la Fórmula 1 los domingos</li><li>Leer sobre relojes que todavía no me puedo permitir</li><li>Correr</li></ul>
-</div>
-</div>
-<div class="cv-side">
-<div>
-<h3>Herramientas</h3>
-<ul class="cv-tools"><li><img src="../assets/icons/tools/illustrator.svg" alt="" width="56" height="56" loading="lazy" decoding="async">Illustrator</li><li><img src="../assets/icons/tools/indesign.svg" alt="" width="56" height="56" loading="lazy" decoding="async">InDesign</li><li><img src="../assets/icons/tools/photoshop.svg" alt="" width="56" height="56" loading="lazy" decoding="async">Photoshop</li><li><img src="../assets/icons/tools/figma.svg" alt="" width="56" height="56" loading="lazy" decoding="async">Figma</li><li><img src="../assets/icons/tools/premiere.svg" alt="" width="56" height="56" loading="lazy" decoding="async">Premiere Pro</li><li><img src="../assets/icons/tools/aftereffects.svg" alt="" width="56" height="56" loading="lazy" decoding="async">After Effects</li><li><img src="../assets/icons/tools/metaads.svg" alt="" width="56" height="56" loading="lazy" decoding="async">Meta Ads</li><li><img src="../assets/icons/tools/googleads.svg" alt="" width="56" height="56" loading="lazy" decoding="async">Google Ads</li><li><img src="../assets/icons/tools/mailchimp.svg" alt="" width="56" height="56" loading="lazy" decoding="async">Mailchimp</li><li><img src="../assets/icons/tools/salesforce.svg" alt="" width="56" height="56" loading="lazy" decoding="async">Salesforce</li></ul>
-</div>
-<div>
-<h3>Idiomas</h3>
-<ul class="cv-langs"><li>Español <span>· Nativo</span></li><li>Inglés <span>· Profesional</span></li><li>Alemán <span>· Intermedio</span></li></ul>
-</div>
-</div>
-</div>
-</div>
-
-</div></section>
-
-<section id="experience">
-<div class="container">
-<div class="section-head">
-<h2 class="section-title fade-up">Experiencia.</h2>
-</div>
-<ol class="cv-roles">
-<li class="cv-role fade-up">
-<div class="cv-when">2025 — 2026</div>
-<div>
-<h3 class="cv-org">Xtone · Porcelanosa Grupo</h3>
-<p class="cv-role-title">Diseñador gráfico y digital</p>
-<ul class="cv-tasks"><li>Packaging y piezas de merchandising corporativo.</li><li>Creatividades para campañas de ads con el equipo de marketing y la agencia.</li><li>Coherencia visual de la marca en todos los formatos y puntos de contacto.</li></ul>
-</div>
-</li>
-<li class="cv-role fade-up">
-<div class="cv-when">2025</div>
-<div>
-<h3 class="cv-org">Montosa</h3>
-<p class="cv-role-title">Diseñador gráfico</p>
-<ul class="cv-tasks"><li>Diseño de packaging, cartelería y material corporativo.</li><li>Maquetación de presentaciones comerciales y materiales internos.</li><li>Edición de vídeo para comunicación interna y externa.</li></ul>
-</div>
-</li>
-<li class="cv-role fade-up">
-<div class="cv-when">2024 — 2025</div>
-<div>
-<h3 class="cv-org">Educa Projects</h3>
-<p class="cv-role-title">Diseñador gráfico y marketing visual</p>
-<ul class="cv-tasks"><li>Rediseño e implantación de la identidad visual de la marca.</li><li>Gestión y seguimiento de campañas de Meta Ads.</li><li>Diseño y maquetación de materiales digitales y editoriales.</li><li>Coordinación con agencia externa y seguimiento de proyectos.</li></ul>
-</div>
-</li>
-</ol>
-</div>
-</section>
-
-<section id="contact">
-<div class="container">
-<div class="contact-wrap">
-<div>
-<h2 class="contact-title fade-up"><span class="hl">Hablemos.</span></h2>
-<p class="contact-tagline fade-up">¿Tienes un puesto, un proyecto o una duda sobre algún caso? Escríbeme y te contesto en el día.</p>
-<p class="contact-direct-label fade-up">Contacto directo</p>
-<div class="direct-links fade-up">
-<a href="mailto:pablo.meyer00@gmail.com" class="contact-direct-link">
-<span class="link-icon">
-<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="m2 7 10 7 10-7"></path></svg>
-</span>
-pablo.meyer00@gmail.com
-</a>
-<a href="tel:+34640096537" class="contact-direct-link">
-<span class="link-icon">
-<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.15 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.06 1.1h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.09 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 21 16.92z"></path></svg>
-</span>
-+34 640 096 537
-</a>
-<a href="https://www.linkedin.com/in/pablo-antonio-meyer-garci/" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Pablo Meyer en LinkedIn">
-<svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"></path><circle cx="4" cy="4" r="2"></circle></svg>
-LinkedIn
-</a>
-</div>
-</div>
-<div>
-<div class="contact-form-card">
-<h3 class="form-title">Escríbeme</h3>
-<p class="hand form-note-hand" aria-hidden="true">leo todos los mensajes yo, prometido</p>
-<form id="contact-form" action="https://formspree.io/f/meeqggqp" method="POST" novalidate>
-<input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
-<div class="fg-row">
-<div class="fg"><label for="f-name">Nombre</label><input id="f-name" type="text" name="name" autocomplete="name" placeholder="Tu nombre" required aria-describedby="f-name-err"><p class="fg-error" id="f-name-err">Dime tu nombre.</p></div>
-<div class="fg"><label for="f-email">Email</label><input id="f-email" type="email" name="email" autocomplete="email" placeholder="tu@email.com" required aria-describedby="f-email-err"><p class="fg-error" id="f-email-err">Escribe un email válido para poder responderte.</p></div>
-</div>
-<div class="fg"><label for="f-message">Mensaje</label><textarea id="f-message" name="message" placeholder="Cuéntame brevemente qué tienes en mente…" required aria-describedby="f-message-err"></textarea><p class="fg-error" id="f-message-err">Escribe un mensaje corto.</p></div>
-<div class="form-footer">
-<button type="submit" class="btn-primary">Enviar →</button>
-</div>
-<p class="form-error" id="form-error" role="alert"></p>
-</form>
-<p id="form-success" role="status" tabindex="-1" hidden>Mensaje enviado. Te responderé lo antes posible.</p>
-</div>
-</div>
-</div>
-</div>
-</section>
+  <section class="contact" id="contact" data-tone="dark" aria-labelledby="contact-h">
+    <div class="contact-grid">
+      <div class="contact-l">
+        <h2 class="contact-h" id="contact-h"><em>Hablemos.</em></h2>
+        <p>¿Tienes una oferta, un proyecto o una pregunta sobre algún caso? Escríbeme y te respondo el mismo día.</p>
+        <ul class="direct">
+          <li><span>Email</span><a href="mailto:pablo.meyer00@gmail.com">pablo.meyer00@gmail.com</a></li>
+          <li><span>Teléfono</span><a href="tel:+34640096537">+34 640 096 537</a></li>
+          <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/pablo-antonio-meyer-garci/" target="_blank" rel="noopener noreferrer">pablo-antonio-meyer-garci ↗</a></li>
+        </ul>
+      </div>
+      <div class="contact-r">
+        <p class="hand" aria-hidden="true">los leo todos yo, prometido</p>
+        <form id="contact-form" action="https://formspree.io/f/meeqggqp" method="POST" novalidate>
+          <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <div class="fg"><label for="f-name">Nombre</label><input id="f-name" name="name" autocomplete="name" placeholder="Tu nombre" required aria-describedby="e-name"><p class="fg-err" id="e-name">Dime tu nombre.</p></div>
+          <div class="fg"><label for="f-email">Email</label><input id="f-email" type="email" name="email" autocomplete="email" placeholder="tu@email.com" required aria-describedby="e-email"><p class="fg-err" id="e-email">Escribe un email válido para poder contestarte.</p></div>
+          <div class="fg"><label for="f-msg">Mensaje</label><textarea id="f-msg" name="message" placeholder="Cuéntame en pocas palabras qué tienes en mente…" required aria-describedby="e-msg"></textarea><p class="fg-err" id="e-msg">Escribe un mensaje corto.</p></div>
+          <button type="submit" class="send">Enviar →</button>
+          <p class="form-err" id="form-err" role="alert"></p>
+        </form>
+        <p id="form-ok" role="status" tabindex="-1" hidden>Mensaje enviado. Te respondo pronto.</p>
+      </div>
+    </div>
+    <footer class="foot">
+      <span>© <span id="yr">2026</span> Pablo Meyer</span>
+      <a href="#top" aria-label="Volver arriba"><img src="../assets/icons/logo-marca.svg" alt="" width="30" height="30"></a>
+      <nav aria-label="En otros sitios"><a href="https://www.linkedin.com/in/pablo-antonio-meyer-garci/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="mailto:pablo.meyer00@gmail.com">Email</a></nav>
+    </footer>
+  </section>
 </main>
 
-<footer>
-<div class="footer-inner">
-<p class="footer-copy">© <span id="copy-year">2026</span> Pablo Meyer</p>
-<a href="#hero" class="footer-logo" aria-label="Pablo Meyer — Inicio">
-<img src="../assets/icons/logo-marca.svg" alt="Pablo Meyer" class="footer-logo-img" width="32" height="32">
-</a>
-<div class="footer-links">
-<a href="https://www.linkedin.com/in/pablo-antonio-meyer-garci/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-<a href="mailto:pablo.meyer00@gmail.com">Email</a>
-</div>
-</div>
-</footer>
-
-<script src="../assets/js/nav.js"></script>
-<script src="../assets/js/home.js"></script>
-
-</body></html>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/SplitText.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.27/dist/lenis.min.js"></script>
+<script src="../site.js"></script>
+</body>
+</html>
