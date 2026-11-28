@@ -491,13 +491,18 @@ a:hover .arr{transform:translateX(5px)}
   .tl-bar{grid-row:2;height:24px;padding:0 6px;font-size:11px}
   .tl-bar{grid-column:var(--c)}
   .tl-row{background:none}
+  /* La escala de anos se queda bajo la cabecera mientras se recorre la lista,
+     y cada fila tiene su carril de siete anos: la barra se lee como posicion */
+  .tl-years{position:sticky;top:var(--hh);z-index:2;background:var(--paper);padding-top:8px}
+  .tl-row::after{content:"";grid-column:1 / -1;grid-row:2;align-self:center;height:24px;background:linear-gradient(90deg,var(--rule) 1px,transparent 1px) 0 0 / calc((100% + 3px) / 7) 100%,rgba(11,11,11,.04)}
+  .tl-bar{position:relative;z-index:1}
   .langs b{font-size:56px}
 }
 
 .hd.on-img{text-shadow:0 1px 10px rgba(0,0,0,.55),0 0 2px rgba(0,0,0,.4)}
 
 .hd::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--paper);opacity:0;transition:opacity .3s var(--ease);box-shadow:0 1px 0 var(--rule)}
-.hd.on-bar::before{opacity:.96}
+.hd.on-bar::before,.hd.on-light.scrolled::before{opacity:1} /* fondo opaco: el texto de debajo no asoma tras la cabecera */
 .hd.on-img::before{background:var(--ink);opacity:.94;box-shadow:0 1px 0 #262626}
 .hd.on-img{text-shadow:none}
 
@@ -737,3 +742,9 @@ a:hover .arr{transform:translateX(5px)}
 /* Aviso de privacidad bajo el formulario */
 .form-legal{margin:14px 0 0;font-size:13px;line-height:1.5;opacity:.7}
 .form-legal a{color:inherit;text-underline-offset:3px}
+
+/* Bordes de pantalla: sobre secciones oscuras la cabecera tiene fondo propio
+   (Safari en iPhone tine la barra de estado con el) y el documento tambien */
+html.edge-dark{background:var(--ink)}
+@media (hover:none),(max-width:760px){html.edge-dark .hd{background-color:var(--ink)}}
+.hd{transition:color .3s var(--ease),background-color .3s var(--ease)}

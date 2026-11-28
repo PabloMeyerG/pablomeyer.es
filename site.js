@@ -38,6 +38,7 @@ const ES = document.documentElement.lang === 'es';
   const hd = $('.hd');
   if (hd) {
     const skip = el => el.closest('.hd, .hd-logo, .menu, .skip, .curtain');
+    const themeMeta = document.querySelector('meta[name="theme-color"]');
     let raf = 0;
     const setTone = () => {
       raf = 0;
@@ -54,6 +55,11 @@ const ES = document.documentElement.lang === 'es';
       });
       /* over photos in a light section, the header gets a strip of paper behind it */
       hd.classList.toggle('on-light', light);
+      /* Screen edges follow the section under the header: Safari on iPhone
+         tints the status bar from the fixed header, and other browsers use
+         theme-color. Without this the bar stayed beige over the dark hero. */
+      root.classList.toggle('edge-dark', !light);
+      if (themeMeta) themeMeta.content = light ? '#F4F2EC' : '#0B0B0B';
       hd.classList.toggle('scrolled', scrollY > innerHeight * 0.75);
       hd.classList.toggle('on-bar', light && onImg);
       hd.classList.toggle('on-img', !light && onImg);
